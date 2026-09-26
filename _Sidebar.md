@@ -1,10 +1,6 @@
-# 3Next — AI Quick Capture & Next Action Assistant
+**3Next Wiki**
 
-> Nói một câu – biết ngay 3 việc cần làm tiếp.
-
-Wiki tài liệu của nhóm **L01 – Show Me Product** cho project 3Next.
-
-## Mục lục
+- [[Home]]
 - [[Project Overview]]
 - [[Market Research]]
 - [[Business Canvas]]
