@@ -2,47 +2,55 @@
 
 ## 1. Sản phẩm tương tự
 
-| # | Sản phẩm | Loại | Hạn chế so với 3Next |
-|---|---|---|---|
-| 1 | Apple Notes / Google Keep | Ghi chú | Ghi tự do, không tách task/deadline |
-| 2 | Apple Reminders | To-do | Phải tự nhập đúng field, tự set ưu tiên bằng tay |
-| 3 | Todoist | To-do | 🚧 Xem lưu ý ở mục 4 |
-| 4 | Google Calendar | Lịch | Có deadline nhưng không giúp quyết định thứ tự làm việc |
-| 5 | 🚧 TODO | | Gợi ý research: TickTick, Microsoft To Do, Motion |
+| # | Sản phẩm | Loại | Điểm mạnh | Hạn chế so với 3Next |
+|---|---|---|---|---|
+| 1 | Apple Notes / Google Keep | Ghi chú | Ghi cực nhanh, miễn phí, có sẵn trên máy | Ghi tự do, không tách task/deadline, không nói làm gì trước |
+| 2 | Apple Reminders | To-do | Tạo nhắc việc bằng Siri. Từ iOS 26, Apple Intelligence gợi ý reminder từ nội dung được chia sẻ và tự chia nhóm task | Chỉ có trên thiết bị Apple, tính năng AI cần iPhone đời mới. Chỉ phân nhóm, không xếp hạng việc nào làm trước |
+| 3 | Todoist | To-do | **Ramble** (2026): nói tự nhiên, AI chuyển thành task, hiểu tiếng Việt, chạy trên mọi nền tảng | **Không tự xếp ưu tiên**: user phải tự nói "P1", "urgent". Vẫn là một danh sách dài. Bản free giới hạn 10 lần Ramble/tháng |
+| 4 | Google Calendar | Lịch | Quản lý thời gian và deadline tốt, miễn phí | Không giúp quyết định thứ tự làm việc, nhập liệu thủ công |
+| 5 | Motion | AI planner | AI **tự xếp ưu tiên và tự sắp lịch** theo deadline, tự điều chỉnh khi kế hoạch thay đổi | Không có gói free, từ **$19/tháng** (trả theo năm). Nhắm vào dân văn phòng và team. App mobile bị giới hạn so với bản desktop |
 
 ## 2. Bảng so sánh tính năng
 
 ✅ có · ❌ không · ? cần kiểm tra
 
-| Tính năng | Notes | Reminders | Todoist | Calendar | #5 | **3Next** |
+| Tính năng | Notes / Keep | Reminders | Todoist | Google Calendar | Motion | **3Next** |
 |---|---|---|---|---|---|---|
-| Capture bằng voice | ? | ? | ✅ | ? | ? | ✅ |
-| AI tự tách task / deadline | ❌ | ? | ✅ | ❌ | ? | ✅ |
-| Tự xếp hạng ưu tiên | ❌ | ❌ | ? | ❌ | ? | ✅ |
-| Chỉ hiển thị Top 3 | ❌ | ❌ | ❌ | ❌ | ? | ✅ |
-| Widget / lock screen | ? | ? | ? | ? | ? | ✅ |
-| Hỗ trợ tiếng Việt | ? | ? | ? | ? | ? | ✅ |
-| Giá | ? | ? | ? | ? | ? | ? |
+| Nói tự nhiên → tạo task | ❌ | ✅ (Siri) | ✅ (Ramble) | ? | ? | ✅ |
+| AI tự xếp hạng ưu tiên | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Rút gọn còn Top 3 việc tiếp theo | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Hiểu tiếng Việt | ? | ? | ✅ | ? | ? | ✅ |
+| Mobile-first | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Nền tảng | Notes: Apple · Keep: đa nền tảng | Chỉ Apple | Đa nền tảng | Đa nền tảng | Web, desktop, mobile hạn chế | iOS / Android |
+| Giá | Miễn phí | Miễn phí | Free (giới hạn Ramble) / Pro trả phí | Miễn phí | Từ $19/tháng, không free | 🚧 TODO |
 
-> 🚧 TODO: kiểm tra từng ô "?" trên app thật, ghi nguồn bên dưới.
+> 🚧 TODO: kiểm tra các ô "?" trên app thật.
 
 ## 3. Insights: gap và cơ hội cho 3Next
 
-| Cách làm hiện có | Cách làm của 3Next |
-|---|---|
-| Ghi tự do hoặc tự nhập đúng field | Nói tự nhiên, AI tự tách task / deadline / priority |
-| Ghi chú dài, thụ động | Tập trung vào hành động, không lưu ghi chú dài |
-| Danh sách việc dài, dễ quá tải | Luôn chỉ hiển thị 3 việc quan trọng nhất |
-| User tự sắp xếp và tự quyết định thứ tự | AI đề xuất thứ tự, giảm áp lực quyết định |
+**"Ghi nhanh bằng giọng nói" không còn là điểm khác biệt.** Todoist Ramble đã làm được, kể cả tiếng Việt. Siri cũng tạo reminder bằng giọng nói được.
 
-Sinh viên bận rộn không cần thêm một "chỗ lưu task", vì Notes đã làm tốt việc đó. Cái họ cần là **được nói cho biết nên làm gì trước**, giảm decision fatigue mỗi lần mở app.
+**Khoảng trống thật nằm ở bước sau khi ghi:** quyết định nên làm gì trước.
 
-## 4. ⚠️ Lưu ý: Todoist Ramble
+| | Ghi nhanh | Tự quyết định làm gì trước | Phù hợp sinh viên |
+|---|---|---|---|
+| Todoist | ✅ | ❌ (user tự set priority) | ✅ |
+| Motion | ❌ | ✅ | ❌ (đắt, thiên desktop, cho dân văn phòng) |
+| **3Next** | ✅ | ✅ (AI chọn Top 3) | ✅ |
 
-Từ đầu 2026, Todoist có tính năng **Ramble**: nói tự nhiên, AI tự chuyển thành task có cấu trúc ([Todoist Help](https://www.todoist.com/help/todoist/todoist-and-ai/dictate-to-add-tasks-with-ramble-P1Raq7vVF)). Như vậy "AI tách task từ giọng nói" **không còn là điểm khác biệt riêng** của 3Next.
+### Positioning
 
-> 🚧 TODO: dùng thử Ramble và làm rõ 3Next khác ở đâu, ví dụ tự xếp hạng Top 3, hỗ trợ tiếng Việt, widget, nhắm riêng vào sinh viên.
+> Todoist giúp ghi nhanh nhưng không nói bạn nên làm gì trước. Motion nói được bạn nên làm gì trước nhưng đắt, thiên về desktop và dân văn phòng.
+> **3Next nằm ở khoảng giữa: nói một câu, AI tự chọn 3 việc nên làm tiếp. Mobile-first, chi phí phù hợp với sinh viên.**
+
+### Hệ quả cho sản phẩm
+
+- **AI xếp hạng và màn hình Top 3** là lõi của sản phẩm, không phải phần phụ. Nếu phần này làm không tốt, 3Next chỉ còn là bản sao của Todoist Ramble.
+- Cần làm rõ AI dựa vào đâu để xếp hạng (deadline, mức độ gấp, thời lượng ước tính...) và cho user thấy lý do vì sao một task nằm trong Top 3.
 
 ## Nguồn
 
-- 🚧 TODO: link nguồn cho từng sản phẩm
+- Todoist Ramble, ngôn ngữ, giới hạn gói free, priority: [Todoist Help – Dictate to add tasks with Ramble](https://www.todoist.com/help/todoist/todoist-and-ai/dictate-to-add-tasks-with-ramble-P1Raq7vVF)
+- Ngày ra mắt Ramble: [PR Newswire – Introducing Todoist Ramble](https://www.prnewswire.com/news-releases/introducing-todoist-ramble-ai-that-turns-natural-speech-into-structured-tasks-302666143.html)
+- Motion: [Efficient App – Motion Review](https://efficient.app/apps/motion)
+- Apple Reminders iOS 26: [9to5Mac – Everything new in Reminders with iOS 26](https://9to5mac.com/2025/10/13/heres-everything-new-in-reminders-with-ios-26/)

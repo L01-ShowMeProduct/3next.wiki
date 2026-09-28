@@ -24,6 +24,10 @@ Nhu cầu ghi và sắp xếp việc thường xuất hiện lúc **đang đi đ
 
 Biến một câu nói hoặc dòng chữ lộn xộn thành **task đã được xếp hạng**, và luôn cho user biết **3 việc nên làm tiếp theo**. Cách này nhanh và ít tốn công hơn hẳn việc tự ghi vào Notes/Reminders rồi tự sắp xếp.
 
+## Điểm khác biệt
+
+Nhiều app đã ghi task bằng giọng nói được, ví dụ Todoist Ramble. Điểm khác của 3Next nằm ở bước sau: **AI tự quyết định 3 việc nên làm tiếp**, user không phải tự set ưu tiên hay tự lướt qua một danh sách dài. Chi tiết ở [[Market Research]].
+
 ## Mục tiêu
 
 | Mục tiêu | Cách đo |

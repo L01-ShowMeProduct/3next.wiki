@@ -23,6 +23,8 @@ User capture một câu nói hoặc dòng chữ lộn xộn, và ngay lập tứ
 
 > 🚧 TODO: cả nhóm chấm Impact và Effort (High / Low) cho từng feature.
 
+> ⚠️ **F5 là điểm khác biệt chính** so với Todoist Ramble (xem [[Market Research]]), nên phải có trong MVP dù effort cao. F2 và F3 cần cho flow, nhưng bản thân chúng không còn là điểm khác biệt.
+
 ## Impact-Effort Matrix
 
 |  | **Low Effort** | **High Effort** |
