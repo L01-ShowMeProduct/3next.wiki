@@ -12,19 +12,17 @@
 
 ## 2. Bảng so sánh tính năng
 
-✅ có · ❌ không · ? cần kiểm tra
+✅ có · ❌ không 
 
 | Tính năng | Notes / Keep | Reminders | Todoist | Google Calendar | Motion | **3Next** |
 |---|---|---|---|---|---|---|
-| Nói tự nhiên → tạo task | ❌ | ✅ (Siri) | ✅ (Ramble) | ? | ? | ✅ |
+| Nói tự nhiên → tạo task | ❌ | ✅ (Siri) | ✅ (Ramble) | ✅ (Google Assistant) | ✅  | ✅ |
 | AI tự xếp hạng ưu tiên | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Rút gọn còn Top 3 việc tiếp theo | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Hiểu tiếng Việt | ? | ? | ✅ | ? | ? | ✅ |
+| Hiểu tiếng Việt | No AI | No AI | ✅ | ✅ | ✅ (cơ bản, giao diện chưa hỗ trợ tiếng Việt)| ✅ |
 | Mobile-first | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
 | Nền tảng | Notes: Apple · Keep: đa nền tảng | Chỉ Apple | Đa nền tảng | Đa nền tảng | Web, desktop, mobile hạn chế | iOS / Android |
-| Giá | Miễn phí | Miễn phí | Free (giới hạn Ramble) / Pro trả phí | Miễn phí | Từ $19/tháng, không free | 🚧 TODO |
-
-> 🚧 TODO: kiểm tra các ô "?" trên app thật.
+| Giá | Miễn phí | Miễn phí | Free (giới hạn Ramble) / Pro trả phí | Miễn phí | Từ $19/tháng, không free | Từ **39.000 VNĐ/tháng** |
 
 ## 3. Insights: gap và cơ hội cho 3Next
 
@@ -47,6 +45,53 @@
 
 - **AI xếp hạng và màn hình Top 3** là lõi của sản phẩm, không phải phần phụ. Nếu phần này làm không tốt, 3Next chỉ còn là bản sao của Todoist Ramble.
 - Cần làm rõ AI dựa vào đâu để xếp hạng (deadline, mức độ gấp, thời lượng ước tính...) và cho user thấy lý do vì sao một task nằm trong Top 3.
+
+## 4. Ma trận định vị thị trường (Positioning Matrix)
+
+Thị trường chia thành 4 góc phần tư dựa trên hai trục:
+* **Trục hoành:** Khả năng tự động hóa quyết định hành động (*Thủ công* ↔ *AI tự đề xuất việc tiếp theo*).
+* **Trục tung:** Tốc độ nhập liệu & Độ thân thiện thiết bị (*Cồng kềnh / Desktop-first* ↔ *Nhanh chóng / Mobile-first*).
+
+```text
+                   Nhanh chóng / Mobile-first
+                               ▲
+            Google Calendar    │
+            Apple Notes        │      ★ 3NEXT
+            Google Keep        │      (Nói nhanh, AI chọn Top 3)
+                               │
+            Todoist Ramble     │
+                               │
+  Thủ công ────────────────────┼──────────────────── AI tự quyết định
+  (User tự xếp P1, P2)         │                     (AI tự chọn Next Action)
+                               │
+                               │      Motion
+                               │      (Tự xếp lịch, đắt, desktop)
+                               │
+                               ▼
+                    Cồng kềnh / Desktop-first
+```
+
+## 5. Chiến lược định giá (Pricing Strategy)
+**Bảng so sánh mức giá thị trường**
+
+| Sản phẩm | Mô hình | Chi phí thực tế (Quy đổi VNĐ) | Khả năng chi trả của sinh viên |
+| -- | -- | -- | -- |
+| Apple Reminders / Keep | Miễn phí hoàn toàn | 0 VNĐ | Mặc định sử dụng |
+| Google Calendar | Miễn phí hoàn toàn | 0 VNĐ | Mặc định sử dụng |
+| Todoist | Freemium | ~100.000 VNĐ/tháng (bản Pro trả năm) | Trung bình, bản free đủ cho nhu cầu cơ bản |
+| Motion | Trả phí bắt buộc | ~480.000 VNĐ/tháng ($19/tháng) | Không khả thi với đại đa số sinh viên |
+| **3Next** | Freemium | ~**39.000 VNĐ/tháng** (~300.000 VNĐ/năm)| Phù hợp (tương đương 1–2 bữa ăn nhẹ/tháng) |
+
+Để người dùng chuyển từ bản Free sang gói trả phí ~39.000 VNĐ/tháng, bản miễn phí không được khóa tính năng Top 3 (vì đây là giá trị cốt lõi), mà cần giới hạn theo tần suất và ngữ cảnh:
+
+- **Gói Miễn phí (Free Tier):**
+   - Giới hạn 20–30 lần capture bằng Voice AI/tháng (đủ dùng thử nghiệm).
+   - Hiển thị Top 3 cơ bản dựa trên deadline cố định.
+
+- **Gói Sinh viên (Pro ~ 39.000 VNĐ/tháng):**
+   - Không giới hạn Voice Capture và Paste nội dung dài (bóc tách cả thông báo môn học/tin nhắn nhóm).
+   - Dynamic Top 3: Tự động tính toán lại Top 3 theo khung giờ thực tế trong ngày và thời lượng rảnh rỗi.
+   - Tích hợp Lock Screen Widget tương tác trực tiếp.
 
 ## Nguồn
 
