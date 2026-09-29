@@ -1,8 +1,8 @@
 # 3Next — AI Quick Capture & Next Action Assistant
 
-> **Nói một câu – biết ngay 3 việc cần làm tiếp.**
+> **Slogan: _Nói một câu – biết ngay 3 việc cần làm tiếp._**
 
-Wiki tài liệu của nhóm **L01 – Show Me Product** cho project **3Next**, môn Phát triển Ứng dụng Di động.
+Wiki tài liệu của nhóm **L01 – Show Me Product** cho project **3Next**, môn **Phát triển Ứng dụng trên Thiết bị Di động (CO3043)**.
 
 3Next giúp sinh viên và người trẻ bận rộn ghi lại task/deadline bằng giọng nói hoặc text. AI tự tách nội dung thành task, deadline, mức ưu tiên và luôn chỉ hiển thị **3 việc quan trọng nhất** cần làm tiếp theo.
 
@@ -19,13 +19,14 @@ Wiki tài liệu của nhóm **L01 – Show Me Product** cho project **3Next**, 
 ## Links
 
 - Repo: https://github.com/L01-ShowMeProduct/3next
-- Project board: _TBD_
+- Project board: https://github.com/orgs/L01-ShowMeProduct/projects/1
 
 ## Thành viên
 
 | Họ tên | MSSV | GitHub | Vai trò |
 |---|---|---|---|
-| ... | ... | @... | Leader |
-| ... | ... | @... | ... |
-| ... | ... | @... | ... |
-| ... | ... | @... | ... |
+|Ngô Quý Chính | 2410405 | @... | Leader |
+| Phạm Nguyễn Đăng Khoa | 2311636 | @... | Member |
+| Bùi Trung Quân | 2312817 | @... | Member |
+| Phạm Tấn Thành | 2313140 | @... | Member |
+| Nguyễn Thanh Bình | 2410355 | @... | Member |
