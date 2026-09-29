@@ -8,11 +8,11 @@
 
 > **Nói một câu – biết ngay 3 việc cần làm tiếp.**
 
-> 🚧 TODO: chốt slogan chính thức.
+## Vấn đề 
 
-## Vấn đề
+Sinh viên nhận task và deadline từ nhiều nguồn rời rạc (lời nói, tin nhắn, giảng viên báo miệng,...) nhưng phải tự bỏ công gom lại thành việc cụ thể rồi tự quyết định thứ tự ưu tiên. 
 
-User nhận task và deadline từ nhiều nguồn (lời nói, tin nhắn, giảng viên báo miệng...) nhưng mất công tự chuyển những thông tin rời rạc đó thành việc cụ thể, rồi lại phải tự sắp xếp việc nào làm trước. Hệ quả là dễ quên và khó ưu tiên.
+Hiện tại họ dùng Notes (không có cấu trúc) hoặc Reminders/Todoist (phải tự nhập đúng field, tự set ưu tiên bằng tay) — không có bước nào tự động xếp hạng task từ thông tin bối cản. Hệ quả là dễ quên việc và mất thời gian mỗi lần quyết định nên làm gì trước.
 
 ## Target user
 
@@ -36,8 +36,6 @@ Nhiều app đã ghi task bằng giọng nói được, ví dụ Todoist Ramble.
 | AI tách task / deadline / priority chính xác | Tỉ lệ task AI tách đúng |
 | User thực sự làm theo Top 3 | Tỉ lệ task trong Top 3 được hoàn thành |
 | User quay lại dùng hằng ngày | Số ngày sử dụng liên tiếp |
-
-> 🚧 TODO: đặt con số mục tiêu cụ thể cho từng dòng.
 
 ## Vì sao là mobile app
 
