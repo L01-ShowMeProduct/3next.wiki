@@ -25,8 +25,8 @@ Wiki tài liệu của nhóm **L01 – Show Me Product** cho project **3Next**, 
 
 | Họ tên | MSSV | GitHub | Vai trò |
 |---|---|---|---|
-|Ngô Quý Chính | 2410405 | @... | Leader |
-| Phạm Nguyễn Đăng Khoa | 2311636 | @... | Member |
-| Bùi Trung Quân | 2312817 | @... | Member |
-| Phạm Tấn Thành | 2313140 | @... | Member |
-| Nguyễn Thanh Bình | 2410355 | @... | Member |
+|Ngô Quý Chính | 2410405 |  [@Smokiestfox](https://github.com/Smokiestfox) | Leader |
+| Phạm Nguyễn Đăng Khoa | 2311636 | [@karmavt123](https://github.com/karmavt123)| Member |
+| Bùi Trung Quân | 2312817 | [@quanbuitrung23128-design](https://github.com/quanbuitrung23128-design)| Member |
+| Phạm Tấn Thành | 2313140 | [@PhamTanThanh2005](https://github.com/PhamTanThanh2005) | Member |
+| Nguyễn Thanh Bình | 2410355 | [@ThanhBinh2006](https://github.com/ThanhBinh2006) | Member |
