@@ -31,7 +31,7 @@ Nếu nỗi đau không có thật hoặc không đủ thường xuyên thì Top
 |---|---|---|
 | **Phỏng vấn bán cấu trúc** (15–20 phút, 8 người) | Hiểu tình huống thật, cách xử lý hiện tại, cảm nhận | Cần nghe chi tiết và hỏi sâu, form khó làm được |
 | **Quan sát hiện vật (artifact walkthrough)** | Người tham gia mở Notes / Zalo / app task đang dùng và chỉ cho nhóm xem | Cho thấy **hành vi thật**, không chỉ lời kể |
-| **Form sàng lọc ngắn** (không phải khảo sát chính) | Chọn đúng đối tượng phỏng vấn | Tránh phỏng vấn người không thuộc nhóm mục tiêu |
+| **Khảo sát Google Form** (nguồn bổ sung, xem [[Survey Form]]) | Sàng lọc đối tượng, thu dữ liệu bối cảnh về nguồn task và cách đang ghi, tìm người để phỏng vấn | Tiếp cận nhiều người nhanh. Chỉ thu được lời tự kể nên không dùng một mình để kết luận |
 
 Nhóm không dùng khảo sát diện rộng làm bằng chứng chính, vì khảo sát chỉ thu được điều người ta nói về bản thân, và dễ lệch nếu câu hỏi dẫn dắt.
 

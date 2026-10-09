@@ -13,7 +13,7 @@ Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng 
 | GitHub Organization | https://github.com/L01-ShowMeProduct |
 | Repository | https://github.com/L01-ShowMeProduct/3next |
 | GitHub Project (board) | https://github.com/orgs/L01-ShowMeProduct/projects/1 |
-| Bằng chứng nghiên cứu (kịch bản, dữ liệu thô đã ẩn danh) | [[User Research]] và [[Interview Guide]] |
+| Bằng chứng nghiên cứu (kịch bản, dữ liệu thô đã ẩn danh) | [[User Research]], [[Survey Form]] và [[Interview Guide]] |
 
 ## Mục lục tài liệu
 
@@ -32,7 +32,7 @@ Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng 
 | 11 | [[User Stories]] | User stories truy vết được tới nhu cầu |
 | 12 | [[User Flows]] | Hai flow quan trọng của MVP |
 | 13 | [[Project Plan]] | Milestone, phân công, backlog task |
-| — | [[Traceability]] | Chuỗi Evidence → Need → Requirement → Story → Feature → Flow → Task |
+| — | [[Survey Form]] | Khảo sát Google Form (nguồn bằng chứng bổ sung) |`r`n| — | [[Traceability]] | Chuỗi Evidence → Need → Requirement → Story → Feature → Flow → Task |
 
 ## Thành viên
 
