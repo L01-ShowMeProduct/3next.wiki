@@ -43,6 +43,4 @@ Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng 
 | Bùi Trung Quân | 2312817 | [@quanbuitrung23128-design](https://github.com/quanbuitrung23128-design) | AI Integration |
 | Phạm Tấn Thành | 2313140 | [@PhamTanThanh2005](https://github.com/PhamTanThanh2005) | Backend & Notification |
 
-Nhóm ban đầu có 5 thành viên. Nguyễn Thanh Bình (2410355) đã rút môn nên không còn trong danh sách.
-
 > Vai trò đang là phân công tạm thời, sẽ điều chỉnh sau.
