@@ -1,4 +1,4 @@
-# Market Research
+# Existing Solutions & Alternatives
 
 ## 1. Sản phẩm tương tự
 
@@ -99,3 +99,23 @@ Thị trường chia thành 4 góc phần tư dựa trên hai trục:
 - Ngày ra mắt Ramble: [PR Newswire – Introducing Todoist Ramble](https://www.prnewswire.com/news-releases/introducing-todoist-ramble-ai-that-turns-natural-speech-into-structured-tasks-302666143.html)
 - Motion: [Efficient App – Motion Review](https://efficient.app/apps/motion)
 - Apple Reminders iOS 26: [9to5Mac – Everything new in Reminders with iOS 26](https://9to5mac.com/2025/10/13/heres-everything-new-in-reminders-with-ios-26/)
+
+## 6. Điều nhóm học được từ phân tích
+
+| Câu hỏi | Trả lời từ nghiên cứu hiện có |
+|---|---|
+| Người dùng đã dùng gì? | Notes/Keep, Reminders, Todoist, Calendar. **Chưa xác minh** bằng phỏng vấn sinh viên HCMUT, đây là việc của [[Evidence Plan]] |
+| Cái gì đã làm tốt? | Ghi nhanh bằng giọng nói (Todoist Ramble, Siri), nhắc việc, quản lý lịch |
+| Cái gì làm chưa tốt? | Không công cụ phổ thông nào chọn giúp "việc nên làm trước". Motion làm được nhưng đắt và thiên desktop |
+| Khoảng trống còn lại? | Bước từ "danh sách dài" đến "3 việc nên làm bây giờ", dành cho sinh viên với chi phí thấp |
+| Điều gì có thể tạo khác biệt? | Top 3 kèm lý do xếp hạng, hỗ trợ tiếng Việt, bước xác nhận để giữ niềm tin |
+| Rủi ro? | Todoist có thể thêm tính năng tự chọn ưu tiên bất cứ lúc nào; lợi thế của 3Next dễ bị sao chép |
+
+## 7. Giải pháp thủ công cần kiểm tra thêm
+
+Ngoài 5 sản phẩm trên, sinh viên có thể đang dùng những cách mà nhóm **chưa nghiên cứu**: nhắn cho chính mình trên Zalo ("Cloud của tôi"), ghi vào sổ tay giấy, chụp ảnh màn hình thông báo, xem deadline trực tiếp trên LMS. Nhóm sẽ hỏi ở phần 3 của [[Interview Guide]] để biết cách nào phổ biến nhất, vì đây mới là đối thủ thực sự mà 3Next phải thay thế.
+
+## 8. Hạn chế
+
+- Thông tin về các sản phẩm lấy từ tài liệu công khai, **chưa dùng thử trực tiếp**. Có thể bổ sung ảnh chụp hoặc ghi chú dùng thử.
+- Giá và tính năng có thể thay đổi theo thời gian.

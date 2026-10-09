@@ -1,5 +1,5 @@
 # User Flows
-Hai flow dưới đây là hai luồng quan trọng nhất của MVP, bao phủ các feature F1–F6 trong [[MVP Features]]
+Hai flow dưới đây là hai luồng quan trọng nhất của MVP, bao phủ các feature F1–F6 trong [[MVP Scope]]
 
 ## Flow 1: Quick Capture
 > Kịch bản: Lan đang đi đường, nhớ ra vài việc cần làm. Bạn mở 3Next và nói: "Thứ 6 nộp báo cáo môn Mobile, mai họp nhóm lúc 9 giờ."
@@ -74,3 +74,18 @@ flowchart TD
 | 4 | User | Chọn một task để xem chi tiết (nội dung, deadline, priority) |
 | 5 | User | Chọn **Hoàn thành** hoặc **Sửa** deadline / priority |
 | 6 | Hệ thống | Xếp hạng lại toàn bộ task và cập nhật Top 3 |
+
+
+## Nhánh lỗi bổ sung
+
+| Tình huống | Hành vi mong đợi | Task |
+|---|---|---|
+| Không có mạng khi capture | Lưu bản capture thô, báo "sẽ xử lý khi có mạng", tự xử lý khi có mạng lại | T10 |
+| Người dùng từ chối quyền micro hoặc notification | Dùng được ở chế độ text, có hướng dẫn bật lại quyền | T02, T09 |
+| AI tách sai hoặc thiếu deadline | Hiển thị ở bước xác nhận để người dùng sửa, không tự bịa deadline | T05 |
+
+## Truy vết
+
+- Flow 1 phục vụ US1–US4 (F1–F4), xem [[User Stories]].
+- Flow 2 phục vụ US5–US7 (F5–F7).
+- Chuỗi đầy đủ từ bằng chứng đến task: [[Traceability]].
