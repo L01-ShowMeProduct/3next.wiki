@@ -32,7 +32,8 @@ Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng 
 | 11 | [[User Stories]] | User stories truy vết được tới nhu cầu |
 | 12 | [[User Flows]] | Hai flow quan trọng của MVP |
 | 13 | [[Project Plan]] | Milestone, phân công, backlog task |
-| — | [[Survey Form]] | Khảo sát Google Form (nguồn bằng chứng bổ sung) |`r`n| — | [[Traceability]] | Chuỗi Evidence → Need → Requirement → Story → Feature → Flow → Task |
+| — | [[Survey Form]] | Khảo sát Google Form (nguồn bằng chứng bổ sung) |
+| — | [[Traceability]] | Chuỗi Evidence → Need → Requirement → Story → Feature → Flow → Task |
 
 ## Thành viên
 

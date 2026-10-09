@@ -10,7 +10,8 @@ Phần desk research về các giải pháp hiện có nằm ở [[Existing Solu
 
 | Mục | Nội dung |
 |---|---|
-| Phương pháp chính | Phỏng vấn bán cấu trúc kèm quan sát hiện vật, xem [[Interview Guide]] |`r`n| Phương pháp bổ sung | Khảo sát Google Form, xem [[Survey Form]] |
+| Phương pháp chính | Phỏng vấn bán cấu trúc kèm quan sát hiện vật, xem [[Interview Guide]] |
+| Phương pháp bổ sung | Khảo sát Google Form, xem [[Survey Form]] |
 | Thời gian thực hiện | [CẦN ĐIỀN: từ ngày ... đến ngày ...] |
 | Hình thức | [CẦN ĐIỀN: trực tiếp / gọi video] |
 | Cách chọn người tham gia | [CẦN ĐIỀN: kênh tuyển, tiêu chí lọc] |
@@ -29,7 +30,20 @@ Phần desk research về các giải pháp hiện có nằm ở [[Existing Solu
 | P7 | | | | |
 | P8 | | | | |
 
-## 3. Kết quả chính`r`n`r`n### 3.1 Khảo sát Google Form (bổ sung)`r`n`r`n| Mục | Nội dung |`r`n|---|---|`r`n| Số phản hồi | [CẦN ĐIỀN] |`r`n| Cơ cấu người trả lời (sinh viên / người đi làm, năm học, khoa) | [CẦN ĐIỀN] |`r`n| Kết quả chính (nguồn task, cách ghi, tần suất quên hoặc trễ, cách sắp xếp) | [CẦN ĐIỀN] |`r`n| Câu trả lời mâu thuẫn hoặc không ủng hộ giả định | [CẦN ĐIỀN] |`r`n`r`nChỉ báo cáo số liệu tổng hợp. Lưu ý các hạn chế của form ở [[Survey Form]].`r`n`r`n### 3.2 Phỏng vấn
+## 3. Kết quả chính
+
+### 3.1 Khảo sát Google Form (bổ sung)
+
+| Mục | Nội dung |
+|---|---|
+| Số phản hồi | [CẦN ĐIỀN] |
+| Cơ cấu người trả lời (sinh viên / người đi làm, năm học, khoa) | [CẦN ĐIỀN] |
+| Kết quả chính (nguồn task, cách ghi, tần suất quên hoặc trễ, cách sắp xếp) | [CẦN ĐIỀN] |
+| Câu trả lời mâu thuẫn hoặc không ủng hộ giả định | [CẦN ĐIỀN] |
+
+Chỉ báo cáo số liệu tổng hợp. Lưu ý các hạn chế của form ở [[Survey Form]].
+
+### 3.2 Phỏng vấn
 
 | Phát hiện | Loại bằng chứng (quan sát / kể quá khứ / dự đoán) | Số người |
 |---|---|---|
