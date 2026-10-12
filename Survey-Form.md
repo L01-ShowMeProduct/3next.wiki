@@ -6,9 +6,9 @@ Khảo sát Google Form do nhóm thực hiện, là **nguồn bằng chứng b�
 |---|---|
 | Link form | https://docs.google.com/forms/d/e/1FAIpQLSetpxmtFTMn4aIumTAqi3rL66S9bcMPW7YbLLO-uav-lbs7VA/viewform |
 | Tên form | Khảo sát cách sinh viên quản lý task và deadline hàng ngày |
-| Ngày mở / đóng | [CẦN ĐIỀN] |
-| Kênh phát | [CẦN ĐIỀN: nhóm lớp, khoa, ...] |
-| Số phản hồi | [CẦN ĐIỀN] |
+| Thời gian có phản hồi | 05/10/2026 đến 11/10/2026 |
+| Kênh phát | Project Arena |
+| Số phản hồi | 14 (12 hoàn chỉnh, đều là sinh viên). Kết quả ở [[User Research]] |
 
 ## Vai trò của form
 
@@ -37,9 +37,6 @@ Form **không dùng một mình để kết luận** A1. Các câu về ý đị
 - Câu về nguyên nhân quên gắn sẵn "vì không ghi kịp lúc".
 - Chưa hỏi năm học, khoa của người tham gia.
 - Form tuyển cả sinh viên và người đi làm. Khi phân tích cần tách hai nhóm.
+- Giới hạn "chọn tối đa" của các câu hỏi không được ép, một số người chọn nhiều hơn giới hạn. Câu bắt buộc "điều chưa muốn dùng" tạo ra các câu trả lời đệm như "chưa".
 - Người trả lời được chọn theo cách thuận tiện, không đại diện cho toàn bộ sinh viên.
 - Phần thông tin liên hệ nằm chung form, dữ liệu thô **không đưa lên wiki**.
-
-## Thay đổi sau khi mở form
-
-[CẦN ĐIỀN: nếu nhóm sửa câu hỏi giữa chừng, ghi ngày và nội dung thay đổi. Phản hồi trước và sau khi sửa không hoàn toàn so sánh được.]

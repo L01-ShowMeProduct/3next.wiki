@@ -6,13 +6,13 @@
 
 ## Vấn đề
 
-Sinh viên nhận task và deadline từ nhiều nguồn rời rạc: giảng viên nói miệng trên lớp, tin nhắn nhóm Zalo, thông báo LMS, lời dặn của bạn cùng nhóm. Họ phải tự gom lại thành việc cụ thể, rồi tự quyết định làm việc nào trước. Hệ quả mà nhóm đang giả định: dễ quên, nộp trễ, và tốn công suy nghĩ mỗi lần phải chọn.
+Sinh viên nhận task và deadline từ nhiều nguồn rời rạc: giảng viên nói miệng trên lớp, tin nhắn nhóm Zalo, thông báo LMS, lời dặn của bạn cùng nhóm. Họ phải tự gom lại thành việc cụ thể, rồi tự quyết định làm việc nào trước. Hệ quả: tốn công suy nghĩ mỗi lần phải chọn việc làm trước, và đôi khi quên hoặc làm gấp vào phút cuối.
 
-> Đây là **giả định của nhóm**, chưa được kiểm chứng bằng nghiên cứu người dùng. Xem [[Critical Assumptions]] và [[Evidence Plan]].
+> Khảo sát 12 sinh viên cho thấy 11/12 nhận task từ 4 nguồn trở lên và 11/12 cần ít nhất vài phút để chọn việc làm trước. Việc quên hoặc trễ có xảy ra nhưng ít (1–2 lần trong 3 tháng). Nhóm vẫn cần phỏng vấn để kiểm chứng thêm. Xem [[User Research]], [[Critical Assumptions]] và [[Evidence Plan]].
 
 ## Người dùng mục tiêu
 
-Sinh viên đại học có lịch dày và nhiều deadline chồng chéo trong cùng một khoảng thời gian (nhóm bắt đầu với sinh viên HCMUT từ năm 2 trở lên, vì họ có nhiều môn có đồ án và deadline song song).
+Sinh viên đại học có lịch dày và nhiều deadline chồng chéo trong cùng một khoảng thời gian. Chưa có dữ liệu về người đi làm trẻ (khảo sát chỉ có 1 phản hồi chưa hoàn chỉnh), nên nhóm tập trung vào sinh viên.
 
 ## Bối cảnh xảy ra vấn đề
 
@@ -47,4 +47,10 @@ Không có bước nào tự động biến "thông tin thô" thành "danh sách
 
 ## Thay đổi so với ý tưởng ban đầu
 
-[CẦN ĐIỀN sau khi có kết quả nghiên cứu.] Ví dụ cần ghi: điều gì nhóm tin lúc đầu, bằng chứng nào làm nhóm đổi ý, và đổi phần nào (người dùng, vấn đề, tính năng). Nếu chưa đổi gì thì ghi rõ "chưa có thay đổi" kèm lý do. Xem [[Evidence Evaluation]].
+Sau khảo sát Google Form (12/10/2026), nhóm quyết định **Revise** giả định A1. Xem [[Evidence Evaluation]].
+
+| Trước | Sau | Bằng chứng |
+|---|---|---|
+| Vấn đề chính là dễ quên và trễ deadline | Vấn đề chính là việc đến từ nhiều nguồn và mất công quyết định làm gì trước | 11/12 nhận task từ ≥4 nguồn; 11/12 cần vài phút để chọn; quên/trễ chỉ 1–2 lần/3 tháng, 0/12 từ 3 lần |
+| Đối tượng: sinh viên và người đi làm trẻ | Tập trung vào sinh viên | Không có dữ liệu người đi làm |
+| Top 3 hiển thị kết quả | Top 3 phải kèm lý do xếp hạng | 6/12 muốn thấy lý do; 7/12 sẽ bỏ qua đề xuất nếu AI sai |

@@ -27,7 +27,7 @@ Phần lớn nội dung canvas chưa được kiểm chứng bằng nghiên cứ
 |---|---|---|
 | Người dùng thực sự chưa chủ động sắp xếp được việc, và đó là nỗi đau đủ lớn (Problem) | A1 | Đang kiểm chứng bằng phỏng vấn, xem [[Evidence Plan]] |
 | Người dùng tin và làm theo Top 3 do AI chọn (Value, Metrics) | A2 | Chưa kiểm chứng |
-| Sinh viên và người đi làm trẻ là nhóm khách hàng đúng (Customer). Hiện nghiên cứu mới tập trung vào sinh viên | A1 | Cần kiểm chứng. Nếu không có dữ liệu về người đi làm thì cần thu hẹp lại về sinh viên |
+| Sinh viên và người đi làm trẻ là nhóm khách hàng đúng (Customer). Khảo sát chỉ có dữ liệu của 12 sinh viên, người đi làm chỉ có 1 phản hồi chưa hoàn chỉnh | A1 | Nhóm quyết định tập trung vào sinh viên, xem [[Evidence Evaluation]]. Ô Customer trong ảnh canvas cần cập nhật theo |
 | Có người sẵn sàng trả cho gói Pro (Revenue) | A7 | Chưa có bằng chứng |
 | Các kênh blog, TikTok, KOL thực sự tiếp cận được người dùng mục tiêu (Channels) | — | Chưa kiểm chứng, và nhóm chưa có ngân sách cho Marketing |
 

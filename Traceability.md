@@ -2,16 +2,16 @@
 
 Chuỗi: **Evidence → User Need → Requirement → User Story → MVP Feature → User Flow → Development Task**.
 
-> **Lưu ý trung thực về bằng chứng:** phần nghiên cứu người dùng chưa được thực hiện, nên cột Evidence chủ yếu ghi **H = giả định của nhóm** (chờ kiểm chứng bằng [[Evidence Plan]]) hoặc **D = desk research** ([[Existing Solutions]]). Khi có phỏng vấn, thay bằng mã tham chiếu như `P3`, `P5` trong [[User Research]].
+> **Lưu ý về bằng chứng:** cột Evidence ghi **Form** = khảo sát Google Form 12 sinh viên ([[User Research]], mục 3.1, phần lớn là lời tự kể hoặc dự đoán nên yếu), **D** = desk research ([[Existing Solutions]]), **H** = giả định của nhóm chưa kiểm chứng. Phỏng vấn chưa thực hiện. Khi có phỏng vấn, bổ sung mã tham chiếu như `P3`, `P5`.
 
 ## Nhu cầu
 
 | ID | Nhu cầu | Bằng chứng hiện có |
 |---|---|---|
-| N1 | Gom việc từ nhiều nguồn nhanh, không nhập tay | H (A1). D: các app task hiện yêu cầu tự nhập hoặc tự đặt ưu tiên |
-| N2 | Ghi lại việc khi không tiện gõ | H (A4). D: Todoist Ramble và Siri đã có voice, nên nhu cầu có thể tồn tại |
-| N3 | Biết nên làm việc nào trước | H (A2). D: chưa app phổ thông nào tự chọn Top N, Motion có nhưng đắt |
-| N4 | Giữ quyền kiểm soát và tin kết quả AI | H (A2, A3) |
+| N1 | Gom việc từ nhiều nguồn nhanh, không nhập tay | Form: 11/12 nhận task từ ≥4 nguồn; 3/12 phiền vì phải nhập nhiều bước. D: các app task hiện yêu cầu tự nhập hoặc tự đặt ưu tiên |
+| N2 | Ghi lại việc khi không tiện gõ | Form (yếu): 9/12 đang bận khi nhận việc, 6/12 mất thời gian mở app, nhưng chỉ 1/12 thích nói hơn gõ. D: Todoist Ramble và Siri đã có voice |
+| N3 | Biết nên làm việc nào trước | Form: 11/12 cần ít nhất vài phút để chọn, 4/12 phải liệt kê hoặc bị rối; AI Top 3 là chức năng được chọn nhiều nhất (6/12, dự đoán). D: chưa app phổ thông nào tự chọn Top N |
+| N4 | Giữ quyền kiểm soát và tin kết quả AI | Form (dự đoán): nếu AI sai, 7/12 bỏ qua đề xuất; 6/12 muốn thấy lý do; 3/12 lo AI ghi sai |
 | N5 | Được nhắc chủ động | H (A5) |
 | N6 | Xem nhanh việc cần làm không mở app | H (A6) |
 
