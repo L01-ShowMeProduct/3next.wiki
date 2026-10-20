@@ -10,9 +10,9 @@ Quyết định cho A1 được nhóm xác nhận ngày 12/10/2026, dựa trên 
 | A2 | Người dùng muốn và tin AI chọn Top 3 | **Yếu / đáng lo.** Nếu AI sai, 8/14 sẽ bỏ qua đề xuất, chỉ 3/14 sẽ chỉnh lại rồi tiếp tục dùng. 4 người lo AI ghi sai hoặc không đủ ngữ cảnh. 7/14 muốn thấy lý do AI ưu tiên. AI đề xuất 3 việc được 6/14 chọn là chức năng giải quyết vấn đề nhất (bằng với ghi nhanh, thấp hơn "AI tự tách câu thành task" 7/14) | Dự đoán tương lai, chưa có prototype | **Investigate further** | Giữ bước xác nhận/sửa (F4). **Bắt buộc hiển thị lý do xếp hạng** trong F5. Xem xét cho người dùng chỉnh số lượng việc hiển thị (6/14 không thấy "3" là vừa đủ) |
 | A3 | AI tách đúng ≥80% với tiếng Việt | Chưa kiểm chứng. 4/14 lo AI ghi sai hoặc không đủ ngữ cảnh. "AI tự tách câu thành task" là chức năng được chọn nhiều nhất (7/14, dự đoán) | Cần prototype và bộ test | **Investigate further** | Đo sớm bằng bộ test 30 câu (T04) |
 | A4 | Người dùng cần voice capture | **Yếu.** Chỉ 1/14 thích nói hơn gõ. 6/14 nói tùy tình huống, 7/14 thích gõ. 6/14 chọn tình huống "đang di chuyển". 7/14 nói mất thời gian mở app, 10/14 nói đang bận khi nhận việc | Dự đoán tương lai | **Investigate further** | Ưu tiên text trước, voice là lựa chọn bổ sung |
-| A5 | Notification nhắc việc có ích | Form không hỏi | | **Investigate further** | Hỏi ở phỏng vấn |
-| A6 | Người dùng muốn widget Top 3 | Form không hỏi | | **Investigate further** | Widget giữ ở mức sau MVP lõi, có điều kiện. Hỏi ở phỏng vấn |
-| A7 | Chịu trả khoảng 39.000 VNĐ/tháng | Form không hỏi | | **Investigate further** | Canvas ghi là giả định |
+| A5 | Notification nhắc việc có ích | | | **Investigate further** | Hỏi ở phỏng vấn |
+| A6 | Người dùng muốn widget Top 3 | | | **Investigate further** | Widget giữ ở mức sau MVP lõi, có điều kiện. Hỏi ở phỏng vấn |
+| A7 | Chịu trả khoảng 39.000 VNĐ/tháng | | | **Investigate further** | Canvas ghi là giả định |
 
 ## Một số điểm rút ra
 
