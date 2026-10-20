@@ -37,6 +37,6 @@ Kết luận: mobile phù hợp nhờ voice capture đúng lúc và thông báo 
 
 Nhóm vẫn muốn làm widget nhưng coi là tính năng phụ, không dùng làm lý do chọn mobile, vì chưa có bằng chứng người dùng cần xem Top 3 mà không mở app.
 
-- Khả thi nhất là widget màn hình chính trên Android (Flutter, package `home_widget`, phần giao diện viết bằng Kotlin và XML).
+- Khả thi nhất là widget màn hình chính trên Android (phần giao diện widget viết bằng Kotlin và XML).
 - Widget lock screen chỉ có trên iOS (WidgetKit, cần Mac và Xcode), nên không nằm trong kế hoạch.
 - Chỉ làm sau khi luồng chính chạy ổn. Xem [[MVP Scope]] và [[Impact-Effort Matrix]].

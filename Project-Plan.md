@@ -18,6 +18,10 @@
 | Backend & Notification | Firebase Auth / Firestore, ranking logic, notification, offline | Phạm Tấn Thành |
 | Research, QA & Docs | Phỏng vấn, test, Wiki, board, nộp bài | Ngô Quý Chính (Leader) |
 
+## Công nghệ
+
+- Frontend: React + TypeScript.
+
 ## Backlog
 
 Mỗi task nên có một Issue trên GitHub, gán người và milestone. Cột Truy vết lấy từ [[Traceability]].
@@ -34,7 +38,7 @@ Mỗi task nên có một Issue trên GitHub, gán người và milestone. Cột
 | T08 | Lưu task, đánh dấu hoàn thành (Firestore) | F6 / US6 | Backend | MVP Release | Chưa bắt đầu |
 | T09 | Notification việc gấp | F7 / US7 | Backend | MVP Release | Chưa bắt đầu |
 | T10 | Xử lý lỗi, offline queue cho capture | F2, F3 / US2, US3 | Backend + UI | Beta | Chưa bắt đầu |
-| T11 | Widget Top 3 Android (`home_widget`, Kotlin) | F8 / US8 | Mobile UI | Beta (có điều kiện) | Chưa bắt đầu |
+| T11 | Widget Top 3 Android (Kotlin) | F8 / US8 | Mobile UI | Beta (có điều kiện) | Chưa bắt đầu |
 | T12 | Phỏng vấn 8 sinh viên, ghi kết quả vào Wiki | Evidence A1 | Research | A1 | Chưa bắt đầu |
 | T13 | Hoàn thiện Wiki, Business Canvas 3×3, kiểm tra link | Tài liệu | Research & Docs | A1 | Đang làm |
 | T14 | Test (unit, widget test) cho luồng chính | F1–F7 | Research & QA | MVP Release | Có 2 widget test |

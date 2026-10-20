@@ -12,7 +12,7 @@ Khảo sát 14 sinh viên cho thấy 13/14 người nhận việc từ 4 nguồn
 
 ## Người dùng mục tiêu
 
-Sinh viên đại học có lịch dày, nhiều deadline chồng nhau. Khảo sát chưa có dữ liệu về người đi làm trẻ (chỉ có 1 phản hồi chưa hoàn chỉnh), nên nhóm tập trung vào sinh viên.
+Sinh viên đại học có lịch dày, nhiều deadline chồng nhau.
 
 ## Bối cảnh
 
