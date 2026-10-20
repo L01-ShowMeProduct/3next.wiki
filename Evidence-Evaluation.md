@@ -26,7 +26,7 @@ Quyết định cho A1 được nhóm xác nhận ngày 12/10/2026, dựa trên 
 2. **Mâu thuẫn:** xem mục 4 của [[User Research]]. Đáng chú ý nhất là nỗi đau có thật nhưng ít và nhẹ, và niềm tin vào AI thấp khi AI sai.
 3. **Hạn chế:** xem mục 5 của [[User Research]].
 4. **Theo ngưỡng đã đặt trước** trong [[Evidence Plan]]: ngưỡng ủng hộ là ≥6/8 người kể tình huống cụ thể gần đây và cách xử lý chủ yếu thủ công. Form cho kết quả 10/14 (khoảng 5,7/8) với cửa sổ 3 tháng thay vì 2 tuần, vẫn dưới ngưỡng ủng hộ. Vì vậy không kết luận Keep. Nhóm chọn **Revise** cho A1: giữ hướng chung, nhưng chỉnh trọng tâm vấn đề và đối tượng, đồng thời vẫn cần phỏng vấn để kiểm chứng thêm.
-5. **Việc cần làm tiếp:** phỏng vấn (T12) để hỏi sâu về tình huống cụ thể gần đây và quan sát hiện vật, ưu tiên những người đã đồng ý dùng thử (12/14 trong form).
+5. **Việc cần làm tiếp:** phỏng vấn người thật (T12) để hỏi sâu về tình huống cụ thể gần đây và xem hiện vật, ưu tiên những người đã đồng ý dùng thử (12/14 trong form). Phần phỏng vấn mô phỏng trong [[User Research]] mục 3.2 do AI đóng vai, không được tính vào đánh giá ở trang này.
 
 ## Nhật ký thay đổi sản phẩm
 

@@ -9,8 +9,6 @@
 | **Beta** | Hoàn thiện, test với người dùng, widget Android nếu còn thời gian |
 | **Final Presentation** | Đánh giá, báo cáo, demo |
 
-[CẦN XÁC NHẬN] Ngày cụ thể của từng milestone theo lịch môn học.
-
 ## Phân công (4 thành viên)
 
 | Vai trò | Phạm vi chính | Người phụ trách |
