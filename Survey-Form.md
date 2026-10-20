@@ -35,7 +35,6 @@ Form không đủ để kết luận A1 một mình. Các câu về ý định d
 - Phần mở đầu giới thiệu 3Next và nêu sẵn vấn đề trước khi hỏi, nên có thể ảnh hưởng đến câu trả lời.
 - Một số đáp án của câu "điều phiền nhất" trùng với tính năng của 3Next.
 - Câu về nguyên nhân quên đã gắn sẵn "vì không ghi kịp lúc".
-- Form không hỏi năm học và khoa.
 - Form có cả sinh viên và người đi làm, nhưng gần như chỉ có sinh viên trả lời.
 - Giới hạn "chọn tối đa" không bị ép, một số người chọn nhiều hơn giới hạn. Câu bắt buộc "điều chưa muốn dùng" khiến nhiều người trả lời cho có, như "chưa".
 - Người trả lời được chọn theo cách thuận tiện, không đại diện cho toàn bộ sinh viên.
