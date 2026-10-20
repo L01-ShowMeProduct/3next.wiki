@@ -4,6 +4,7 @@
 
 - Desk research về giải pháp hiện có: [[Existing Solutions]].
 - Khảo sát Google Form với sinh viên: mục 3.1, câu hỏi ở [[Survey Form]].
+- Persona rút ra từ khảo sát: mục 3.2.
 - Phỏng vấn kèm xem hiện vật: chưa thực hiện, đây là bước tiếp theo.
 
 ## 2. Phương pháp và người tham gia
@@ -11,6 +12,7 @@
 | Mục | Nội dung |
 |---|---|
 | Khảo sát Google Form | 05/10/2026 đến 14/10/2026, phát qua Project Arena, 14 sinh viên trả lời đầy đủ |
+| Persona | Tổng hợp từ 14 phản hồi khảo sát, chia theo cách quản lý việc chính |
 | Phỏng vấn | Chưa thực hiện. Kịch bản ở [[Interview Guide]] |
 
 ## 3. Kết quả chính
@@ -65,6 +67,54 @@ Mẫu nhỏ nên kết quả ghi dạng số người trên 14, không quy ra ph
 | Tình huống có thể dùng (tối đa 3) | Khi vừa nhận nhiều việc cùng lúc 10 · Giữa giờ học hoặc làm việc 6 · Khi di chuyển 6 · Trước khi ngủ 4 · Khi quá nhiều việc chưa biết bắt đầu từ đâu 4 |
 | Điều khiến chưa muốn dùng (câu tự do) | Lo AI ghi sai hoặc thiếu ngữ cảnh 4 · Muốn đồng bộ Google Calendar 1 · "Không phải vấn đề tôi gặp" hoặc "tôi thường tự nhớ" 2 · Không rõ hoặc để trống 7 |
 
+### 3.2 Persona rút ra từ khảo sát
+
+Ba nhóm người dùng dưới đây được tổng hợp từ 14 phản hồi khảo sát, chia theo cách họ quản lý việc chính (câu "cách dùng thường xuyên nhất"). Đây không phải phỏng vấn: nhóm chỉ có số liệu khảo sát, không có thêm chi tiết cá nhân. Mỗi nhóm chỉ có 4–6 người nên chỉ dùng để tham khảo khi thiết kế.
+
+**Persona A: Người tự nhớ** (6/14 người)
+
+| Mục | Từ khảo sát |
+|---|---|
+| Cách quản lý | Chủ yếu nhớ trong đầu, thỉnh thoảng ghi vào Notes hoặc tự nhắn trên Zalo |
+| Khối lượng | 3–5 việc mỗi tuần: 3 người. 6–10 việc: 3 người. Cả 6 người nhận việc từ 4 nguồn trở lên |
+| Từng quên hoặc trễ | 1–2 lần trong 3 tháng: 4/6. Chưa lần nào: 2/6 |
+| Vì sao không ghi ngay | Nghĩ rằng mình sẽ nhớ: 6/6. Đang bận: 4/6 |
+| Khó nhất khi chọn việc | Quá nhiều deadline gần nhau: 4/6 |
+| Với 3Next | 5/6 muốn thấy lý do AI ưu tiên. Nếu AI sai, 4/6 sẽ bỏ qua đề xuất. Mức muốn thử trung bình 3,8/5 |
+
+Nhu cầu: có chỗ ghi nhanh gần như không tốn công, vì họ chủ yếu không ghi. Điều kiện để dùng: app phải nhanh hơn việc tự nhớ và giải thích được vì sao xếp việc đó lên đầu.
+
+**Persona B: Người dùng Google Calendar** (4/14 người)
+
+| Mục | Từ khảo sát |
+|---|---|
+| Cách quản lý | Dùng Google Calendar là chính, kèm Notes |
+| Khối lượng | 3–5 việc mỗi tuần: 3/4. Nhận việc từ 4 nguồn trở lên: cả 4 người |
+| Từng quên hoặc trễ | 1–2 lần: 2/4. Chưa lần nào: 2/4 |
+| Quyết định thứ tự | Cả 4 người mất vài phút suy nghĩ |
+| Điều phiền | 3/4 không thấy phiền gì. 2/4 nói phải nhập nhiều bước |
+| Với 3Next | Cả 4 người muốn thấy deadline và mức độ quan trọng. Nếu AI sai, 2/4 chỉ dùng chức năng ghi việc. 3/4 thấy 3 việc là vừa đủ. Mức muốn thử trung bình 3,75/5 |
+
+Nhu cầu: ít, vì họ đã có công cụ và ít thấy phiền. Điều kiện để dùng: không làm họ quản lý ở hai nơi (một người trong câu tự do nêu mong muốn đồng bộ Google Calendar).
+
+**Persona C: Người dùng nhiều công cụ, phải tự sắp xếp** (4/14 người)
+
+| Mục | Từ khảo sát |
+|---|---|
+| Cách quản lý | Không có cách chính cố định, dùng Notes, Zalo, Todoist hoặc ghi giấy cùng lúc |
+| Khối lượng | 6–10 việc: 2 người. Trên 10 việc: 1 người. 3–5 việc: 1 người |
+| Từng quên hoặc trễ | Cả 4 người từng quên 1–2 lần |
+| Quyết định thứ tự | 2/4 phải ngồi liệt kê mới quyết định được |
+| Điều phiền | Việc nằm rải rác nhiều nơi: 3/4. Phải tự xếp thứ tự ưu tiên: 3/4 |
+| Với 3Next | Mức muốn thử trung bình 4,25/5, cao nhất trong ba nhóm. Nếu AI sai, 3/4 sẽ bỏ qua đề xuất. Ý kiến về số lượng 3 việc phân tán (vừa đủ, quá ít, quá nhiều, muốn tự chọn mỗi loại một người) |
+
+Nhu cầu: gom việc từ nhiều nơi về một chỗ và có người xếp thứ tự giúp. Đây là nhóm khớp nhất với giá trị mà 3Next muốn mang lại. Điều kiện để dùng: kết quả xếp hạng phải đáng tin, và cho chỉnh số lượng việc hiển thị.
+
+**Điều rút ra**
+- Nhóm C có nhu cầu rõ nhất, nhóm A cần app rất nhanh, nhóm B ít cần.
+- Ở cả ba nhóm, đa số vẫn nói sẽ bỏ qua đề xuất của AI khi bị xếp sai, nên việc giải thích lý do xếp hạng và cho chỉnh lại là quan trọng.
+- Các điểm này cần được kiểm tra bằng phỏng vấn với người dùng.
+
 ## 4. Phát hiện mâu thuẫn hoặc bất ngờ
 
 - Danh sách dài gây choáng ngợp không được ủng hộ: phần giới thiệu của form nêu đây là vấn đề chính, nhưng không ai chọn nó là điều phiền nhất. 4/14 người nói không thấy phiền gì.
@@ -87,6 +137,7 @@ Mẫu nhỏ nên kết quả ghi dạng số người trên 14, không quy ra ph
 - Câu bắt buộc "điều chưa muốn dùng" khiến 7/14 người trả lời cho có.
 - Một số phản hồi tự mâu thuẫn, ví dụ chọn "chưa lần nào" ở câu tần suất nhưng vẫn chọn hậu quả "làm gấp vào phút cuối".
 - Câu hỏi quá khứ trong 3 tháng có thể nhớ sai, câu về 3Next là dự đoán. Ngưỡng 3 tháng không khớp với ngưỡng 2 tuần trong [[Evidence Plan]].
+- Persona chỉ dựa trên 4–6 người mỗi nhóm, chỉ để tham khảo.
 - Chưa có phỏng vấn, nên chưa có dữ liệu quan sát trực tiếp về cách người dùng ghi việc.
 
 ## 6. Ý nghĩa với dự án
