@@ -12,23 +12,21 @@ User capture một câu nói hoặc dòng chữ lộn xộn, và ngay lập tứ
 
 | # | Feature | Impact | Effort | Vào MVP? |
 |---|---|---|---|---|
-| F1 | Capture bằng text | High| Low| ✅ |
-| F2 | Capture bằng voice |High |Low–Medium | ✅|
-| F3 | AI tách task / deadline / priority |High |High | ✅|
-| F4 | Xác nhận / sửa task trước khi lưu | High| Low| ✅|
-| F5 | Xếp hạng và màn hình Top 3 | High |High | ✅ (điểm khác biệt chính)|
-| F6 | Đánh dấu hoàn thành task | High| Low| ✅|
-| F7 | Push notification khi có việc gấp | High |Medium | ✅|
-| F8 | Widget Top 3 (Android) | Chưa rõ (cần kiểm chứng A6) | High | ⏳ Sau MVP lõi, có điều kiện |
-
-> ⚠️ **F5 là điểm khác biệt chính** so với Todoist Ramble (xem [[Existing Solutions]]), nên phải có trong MVP dù effort cao. F2 và F3 cần cho flow, nhưng bản thân chúng không còn là điểm khác biệt.
+| F1 | Capture bằng text | High| Low| Có |
+| F2 | Capture bằng voice |High |Low–Medium | Có |
+| F3 | AI tách task / deadline / priority |High |High | Có |
+| F4 | Xác nhận / sửa task trước khi lưu | High| Low| Có |
+| F5 | Xếp hạng và màn hình Top 3 | High |High | Có |
+| F6 | Đánh dấu hoàn thành task | High| Low| Có |
+| F7 | Push notification khi có việc gấp | High |Medium | Có |
+| F8 | Widget Top 3 (Android) | Chưa rõ (cần kiểm chứng A6) | High | Sau MVP lõi, có điều kiện |
 
 ## Impact-Effort Matrix
 
 |  | **Low Effort** | **High Effort** |
 |---|---|---|
-| **High Impact** | ⭐ Quick wins (làm trước): F1 Capture text, F2 Capture voice, F4 Xác nhận/sửa task, F6 Đánh dấu hoàn thành | 🏔️ Major projects (lên kế hoạch):  F3 AI tách task, F5 Xếp hạng + Top 3, F7 Push notification|
-| **Low Impact** | 🧩 Fill-ins (nếu dư thời gian): Habit tracking, Chuỗi hằng ngày, Báo cáo tổng hợp | ⏳ Hoãn: F8 Widget Android (làm sau F1–F7). ❌ Bỏ qua: Widget lock screen iOS, Full note-taking, Full calendar, Team collaboration/social, Advanced project management |
+| **High Impact** | Quick wins: F1 Capture text, F2 Capture voice, F4 Xác nhận/sửa task, F6 Đánh dấu hoàn thành | Major projects: F3 AI tách task, F5 Xếp hạng + Top 3, F7 Push notification |
+| **Low Impact** | Fill-ins: Habit tracking, Chuỗi hằng ngày, Báo cáo tổng hợp | Hoãn: F8 Widget Android, làm sau F1–F7. Bỏ qua: Widget lock screen iOS, Full note-taking, Full calendar, Team collaboration/social, Advanced project management |
 
 ![Impact-Effort Matrix](https://github.com/L01-ShowMeProduct/3next/raw/develop/docs/assets/impact-effort-matrix.png)
 
