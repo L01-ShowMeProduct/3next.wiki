@@ -1,43 +1,42 @@
 # Mobile Rationale
 
-Câu hỏi cần trả lời: **mobile có thực sự cải thiện nhiệm vụ và bối cảnh của người dùng không?**
+Câu hỏi cần trả lời: mobile có thật sự giúp người dùng làm việc này tốt hơn không?
 
 ## Nhiệm vụ và bối cảnh
 
-Nhiệm vụ: ghi nhanh những việc vừa nghe hoặc vừa nhớ ra, và biết nên làm gì tiếp theo. Bối cảnh: đang đi đường, giữa giờ học, đầu ngày, trước khi ngủ. Đó là những lúc người dùng cầm điện thoại, tay bận, và không ngồi trước máy tính.
+Người dùng cần ghi nhanh những việc vừa nghe hoặc vừa nhớ ra, và biết nên làm gì tiếp theo. Họ thường ở ngoài lớp, trên đường, hoặc đang cầm điện thoại với tay bận. Những lúc này họ không ngồi trước máy tính.
 
-## Khả năng mobile phục vụ trực tiếp nhiệm vụ
+## Khả năng của mobile liên quan trực tiếp
 
-| Khả năng | Vì sao liên quan | Mức độ |
-|---|---|---|
-| **Microphone + speech-to-text** | Nói thay vì gõ khi đang đi bộ hoặc vừa ra khỏi lớp. Đây là lý do chính | Cốt lõi |
-| **Thiết bị cá nhân luôn mang theo** | Việc phát sinh bất kỳ lúc nào, cần ghi ngay trước khi quên | Cốt lõi |
-| **Push notification** | Nhắc việc gấp mà người dùng không cần tự nhớ mở app | Cốt lõi |
-| **Widget màn hình chính (Android)** | Xem Top 3 mà không cần mở app | Phụ, chưa có bằng chứng, xem bên dưới |
-
-## Ràng buộc của mobile mà nhóm đã tính đến
-
-- **Nhận dạng giọng nói tiếng Việt** có thể sai khi ồn (đường phố, hành lang). Vì vậy luôn có phương án nhập text và bước xác nhận trước khi lưu.
-- **Cần mạng** để gọi LLM. Khi không có mạng, app lưu bản capture thô và xử lý khi có mạng lại (xem nhánh lỗi trong [[User Flows]]).
-- **Quyền truy cập** microphone và notification có thể bị từ chối. App phải dùng được ở chế độ text.
-- **Android có thể chặn hoặc trì hoãn notification** của app chạy nền (tiết kiệm pin). Cần kiểm tra trên thiết bị thật.
-- **Màn hình nhỏ:** nên chỉ hiển thị 3 việc, điều này cũng khớp với ý tưởng Top 3.
-
-## Các nền tảng khác có giải quyết được không?
-
-| Phương án | Đánh giá |
+| Khả năng | Liên quan thế nào |
 |---|---|
-| **Web / desktop app** | Không có mặt ở những lúc cần capture (đi đường, giữa giờ học). Motion là ví dụ: mạnh nhưng thiên desktop |
-| **Chatbot trên Zalo / Telegram** | **Ứng viên thay thế đáng cân nhắc nhất**: không cần cài app, đã có sẵn thói quen nhắn tin. Nhược điểm: không có widget, notification phụ thuộc app chat, khó làm giao diện xác nhận và kéo thả. Nhóm sẽ hỏi trong phỏng vấn xem người dùng có thích hướng này không |
-| **Siri / Google Assistant** | Tạo reminder bằng giọng nói được, nhưng không tách nhiều việc trong một câu và không xếp hạng |
-| **Todoist Ramble** | Ghi bằng giọng nói tốt, nhưng không chọn việc nên làm trước. Xem [[Existing Solutions]] |
+| Microphone và speech-to-text | Nói thay vì gõ khi đang đi hoặc vừa ra khỏi lớp. Đây là lý do chính |
+| Thiết bị mang theo người | Việc phát sinh bất kỳ lúc nào, cần ghi ngay trước khi quên |
+| Push notification | Nhắc việc gấp mà người dùng không cần tự nhớ mở app |
+| Widget màn hình chính (Android) | Xem Top 3 không cần mở app. Chỉ là phần phụ, chưa có bằng chứng người dùng cần |
 
-Kết luận tạm thời: mobile phù hợp vì lý do **voice capture đúng lúc** và **notification chủ động**. Phương án chatbot chưa bị loại và sẽ được đưa vào [[Interview Guide]].
+## Hạn chế của mobile
 
-## Về widget / lock screen
+- Nhận dạng giọng nói tiếng Việt có thể sai khi ồn. App cần cho nhập text và có bước xác nhận trước khi lưu.
+- Gọi LLM cần có mạng. Khi mất mạng, app lưu bản ghi thô rồi xử lý lại khi có mạng (xem [[User Flows]]).
+- Người dùng có thể từ chối quyền micro hoặc thông báo. App vẫn phải dùng được ở chế độ text.
+- Android có thể chặn hoặc trì hoãn thông báo của app chạy nền, cần thử trên máy thật.
 
-Nhóm vẫn muốn làm widget, nhưng xếp nó là **tính năng phụ**, không dùng làm lý do chính để chọn mobile, vì chưa có bằng chứng người dùng cần xem Top 3 mà không mở app.
+## Các nền tảng khác có làm được không
 
-- Khả thi nhất: widget màn hình chính trên **Android** (Flutter + package `home_widget`, phần giao diện widget viết native bằng Kotlin/XML).
-- Widget lock screen chỉ thực tế trên iOS (WidgetKit, cần Mac và Xcode), nên không nằm trong kế hoạch.
-- Sẽ làm sau khi luồng chính chạy ổn, và chỉ giữ nếu phỏng vấn cho thấy nhu cầu. Xem [[MVP Scope]] và [[Impact-Effort Matrix]].
+| Phương án | Nhận xét |
+|---|---|
+| Web hoặc desktop | Không có mặt đúng lúc cần ghi (đi đường, giữa giờ học). Motion là ví dụ: mạnh nhưng thiên về desktop |
+| Chatbot Zalo hoặc Telegram | Phương án thay thế đáng cân nhắc nhất: không cần cài app, người dùng quen nhắn tin. Nhược điểm: không có widget, thông báo phụ thuộc app chat, khó làm màn hình xác nhận và kéo thả |
+| Siri, Google Assistant | Tạo nhắc việc bằng giọng nói được, nhưng không tách nhiều việc trong một câu và không xếp hạng |
+| Todoist Ramble | Ghi bằng giọng nói tốt, nhưng không chọn việc nên làm trước. Xem [[Existing Solutions]] |
+
+Kết luận: mobile phù hợp nhờ voice capture đúng lúc và thông báo chủ động. Khảo sát cho thấy voice chưa phải lựa chọn chính của người dùng (chỉ 1/14 thích nói hơn gõ, 6/14 tùy tình huống), nên text vẫn là đường nhập mặc định. Phương án chatbot chưa bị loại, nhóm sẽ hỏi trong phỏng vấn ([[Interview Guide]]).
+
+## Về widget
+
+Nhóm vẫn muốn làm widget nhưng coi là tính năng phụ, không dùng làm lý do chọn mobile, vì chưa có bằng chứng người dùng cần xem Top 3 mà không mở app.
+
+- Khả thi nhất là widget màn hình chính trên Android (Flutter, package `home_widget`, phần giao diện viết bằng Kotlin và XML).
+- Widget lock screen chỉ có trên iOS (WidgetKit, cần Mac và Xcode), nên không nằm trong kế hoạch.
+- Chỉ làm sau khi luồng chính chạy ổn. Xem [[MVP Scope]] và [[Impact-Effort Matrix]].

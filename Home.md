@@ -43,5 +43,3 @@ Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng 
 | Phạm Nguyễn Đăng Khoa | 2311636 | [@karmavt123](https://github.com/karmavt123) | Mobile UI & Voice |
 | Bùi Trung Quân | 2312817 | [@quanbuitrung23128-design](https://github.com/quanbuitrung23128-design) | AI Integration |
 | Phạm Tấn Thành | 2313140 | [@PhamTanThanh2005](https://github.com/PhamTanThanh2005) | Backend & Notification |
-
-> Vai trò đang là phân công tạm thời, sẽ điều chỉnh sau.

@@ -2,55 +2,55 @@
 
 ## Sản phẩm
 
-**3Next — AI Quick Capture & Next Action Assistant.** Người dùng nói hoặc gõ một câu lộn xộn, AI tách thành task có deadline và mức ưu tiên, rồi app chỉ hiển thị **3 việc nên làm tiếp theo**.
+3Next (AI Quick Capture & Next Action Assistant) là app cho phép người dùng nói hoặc gõ một câu, AI tự tách thành các task kèm deadline và mức ưu tiên, rồi chỉ hiển thị 3 việc nên làm tiếp theo.
 
 ## Vấn đề
 
-Sinh viên nhận task và deadline từ nhiều nguồn rời rạc: giảng viên nói miệng trên lớp, tin nhắn nhóm Zalo, thông báo LMS, lời dặn của bạn cùng nhóm. Họ phải tự gom lại thành việc cụ thể, rồi tự quyết định làm việc nào trước. Hệ quả: tốn công suy nghĩ mỗi lần phải chọn việc làm trước, và đôi khi quên hoặc làm gấp vào phút cuối.
+Sinh viên nhận việc từ nhiều nơi: giảng viên nói trên lớp, nhóm Zalo, thông báo LMS, bạn cùng nhóm nhắn. Họ phải tự gom lại thành từng việc, rồi tự quyết định làm việc nào trước. Việc này tốn công, và đôi khi dẫn đến quên hoặc làm gấp vào phút cuối.
 
-> Khảo sát 12 sinh viên cho thấy 11/12 nhận task từ 4 nguồn trở lên và 11/12 cần ít nhất vài phút để chọn việc làm trước. Việc quên hoặc trễ có xảy ra nhưng ít (1–2 lần trong 3 tháng). Nhóm vẫn cần phỏng vấn để kiểm chứng thêm. Xem [[User Research]], [[Critical Assumptions]] và [[Evidence Plan]].
+Khảo sát 14 sinh viên cho thấy 13/14 người nhận việc từ 4 nguồn trở lên, và 13/14 người cần ít nhất vài phút để chọn việc làm trước. Quên hoặc trễ có xảy ra nhưng không nhiều (1–2 lần trong 3 tháng). Xem [[User Research]].
 
 ## Người dùng mục tiêu
 
-Sinh viên đại học có lịch dày và nhiều deadline chồng chéo trong cùng một khoảng thời gian. Chưa có dữ liệu về người đi làm trẻ (khảo sát chỉ có 1 phản hồi chưa hoàn chỉnh), nên nhóm tập trung vào sinh viên.
+Sinh viên đại học có lịch dày, nhiều deadline chồng nhau. Khảo sát chưa có dữ liệu về người đi làm trẻ (chỉ có 1 phản hồi chưa hoàn chỉnh), nên nhóm tập trung vào sinh viên.
 
-## Bối cảnh xảy ra vấn đề
+## Bối cảnh
 
-Nhu cầu ghi và sắp xếp việc xuất hiện ở bốn thời điểm: **đang đi đường, giữa giờ học, đầu ngày, trước khi ngủ**. Đó đều là lúc không tiện mở app phức tạp hoặc gõ nhiều.
+Nhu cầu ghi và sắp xếp việc thường xuất hiện lúc đang đi đường, giữa giờ học, đầu ngày và trước khi ngủ. Đây đều là lúc khó mở app phức tạp hoặc gõ nhiều.
 
-## Người dùng đang xử lý thế nào (giả định ban đầu)
+## Cách người dùng đang xử lý
 
-- Ghi tự do vào Notes hoặc nhắn cho chính mình trên Zalo: nhanh, nhưng không có cấu trúc, không nói việc nào làm trước.
-- Dùng Reminders / Todoist: phải tự nhập từng field và tự đặt mức ưu tiên.
+- Ghi vào Notes hoặc nhắn cho chính mình trên Zalo: nhanh nhưng không có cấu trúc, không cho biết việc nào làm trước.
+- Dùng Reminders hoặc Todoist: phải tự nhập từng mục và tự đặt mức ưu tiên.
 - Nhớ trong đầu.
 
-Không có bước nào tự động biến "thông tin thô" thành "danh sách đã xếp hạng". Phần này sẽ được kiểm tra lại bằng phỏng vấn, xem [[User Research]].
+Khảo sát cho thấy cách phổ biến nhất là tự nhớ (6/14), sau đó là Google Calendar (4/14). Chỉ 3/14 người dùng Reminders hoặc Todoist.
 
 ## Hướng giải pháp
 
-1. Capture bằng text hoặc voice, một câu có thể chứa nhiều việc.
-2. AI tách task, deadline, priority.
-3. Người dùng xác nhận hoặc sửa trước khi lưu (để kiểm soát lỗi của AI).
-4. App xếp hạng và chỉ hiển thị Top 3.
-5. Notification nhắc việc gấp.
+1. Nhập bằng text hoặc voice, một câu có thể chứa nhiều việc.
+2. AI tách task, deadline, mức ưu tiên.
+3. Người dùng xem và sửa trước khi lưu.
+4. App xếp hạng và chỉ hiện Top 3, kèm lý do.
+5. Thông báo nhắc việc gấp.
 
-Điểm khác biệt so với các công cụ hiện có nằm ở bước 4: không chỉ ghi nhanh, mà **chọn giúp** việc nên làm tiếp theo. Chi tiết ở [[Existing Solutions]].
+Điểm khác với các công cụ hiện có là bước 4: app chọn giúp việc nên làm tiếp, thay vì chỉ ghi nhanh. Xem [[Existing Solutions]].
 
 ## Mục tiêu và cách đo
 
 | Mục tiêu | Cách đo |
 |---|---|
-| Capture nhanh hơn cách hiện tại | Thời gian và số thao tác để ghi một task |
-| AI tách task / deadline / priority đúng | Tỉ lệ task AI tách đúng |
+| Ghi nhanh hơn cách hiện tại | Thời gian và số thao tác để ghi một việc |
+| AI tách đúng task, deadline, ưu tiên | Tỉ lệ task AI tách đúng |
 | Người dùng làm theo Top 3 | Tỉ lệ task trong Top 3 được hoàn thành |
 | Người dùng quay lại dùng | Số ngày dùng liên tiếp |
 
 ## Thay đổi so với ý tưởng ban đầu
 
-Sau khảo sát Google Form (12/10/2026), nhóm quyết định **Revise** giả định A1. Xem [[Evidence Evaluation]].
+Sau khảo sát, nhóm chọn Revise cho giả định A1 (xem [[Evidence Evaluation]]). Các thay đổi:
 
-| Trước | Sau | Bằng chứng |
+| Trước | Sau | Lý do |
 |---|---|---|
-| Vấn đề chính là dễ quên và trễ deadline | Vấn đề chính là việc đến từ nhiều nguồn và mất công quyết định làm gì trước | 11/12 nhận task từ ≥4 nguồn; 11/12 cần vài phút để chọn; quên/trễ chỉ 1–2 lần/3 tháng, 0/12 từ 3 lần |
-| Đối tượng: sinh viên và người đi làm trẻ | Tập trung vào sinh viên | Không có dữ liệu người đi làm |
-| Top 3 hiển thị kết quả | Top 3 phải kèm lý do xếp hạng | 6/12 muốn thấy lý do; 7/12 sẽ bỏ qua đề xuất nếu AI sai |
+| Vấn đề chính là dễ quên và trễ deadline | Vấn đề chính là việc đến từ nhiều nguồn và mất công quyết định làm gì trước | 13/14 nhận việc từ ≥4 nguồn, 13/14 cần vài phút để chọn. Quên hoặc trễ chỉ 1–2 lần trong 3 tháng, không ai quá 3 lần |
+| Đối tượng: sinh viên và người đi làm trẻ | Chỉ tập trung vào sinh viên | Chưa có dữ liệu về người đi làm |
+| Top 3 chỉ hiển thị kết quả | Top 3 kèm lý do xếp hạng | 7/14 muốn thấy lý do. 8/14 sẽ bỏ qua đề xuất nếu AI sai |

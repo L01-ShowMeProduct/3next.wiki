@@ -104,7 +104,7 @@ Thị trường chia thành 4 góc phần tư dựa trên hai trục:
 
 | Câu hỏi | Trả lời từ nghiên cứu hiện có |
 |---|---|
-| Người dùng đã dùng gì? | Theo khảo sát 12 sinh viên ([[User Research]]): Notes 9, tự nhớ trong đầu 7, Google Calendar 6, Zalo/Messenger tự nhắn cho mình 4, Reminders/Todoist chỉ 2. Cách dùng thường xuyên nhất là tự nhớ (6). Todoist không phải đối thủ chính. Cần xác minh thêm bằng phỏng vấn ([[Evidence Plan]]) |
+| Người dùng đã dùng gì? | Theo khảo sát 14 sinh viên ([[User Research]]): Notes 11, tự nhớ trong đầu 7, Google Calendar 7, Zalo/Messenger tự nhắn cho mình 5, Reminders/Todoist chỉ 3. Cách dùng thường xuyên nhất là tự nhớ (6). Todoist không phải đối thủ chính. Cần xác minh thêm bằng phỏng vấn ([[Evidence Plan]]) |
 | Cái gì đã làm tốt? | Ghi nhanh bằng giọng nói (Todoist Ramble, Siri), nhắc việc, quản lý lịch |
 | Cái gì làm chưa tốt? | Không công cụ phổ thông nào chọn giúp "việc nên làm trước". Motion làm được nhưng đắt và thiên desktop |
 | Khoảng trống còn lại? | Bước từ "danh sách dài" đến "3 việc nên làm bây giờ", dành cho sinh viên với chi phí thấp |

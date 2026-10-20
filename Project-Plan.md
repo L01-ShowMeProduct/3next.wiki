@@ -13,8 +13,6 @@
 
 ## Phân công (4 thành viên)
 
-Nhóm còn 4 người, nên các vai trò được gộp lại. Phân công dưới đây là **tạm thời**, sẽ điều chỉnh sau:
-
 | Vai trò | Phạm vi chính | Người phụ trách |
 |---|---|---|
 | Mobile UI & Voice | Capture, Top 3, confirm, voice-to-text, widget Android | Phạm Nguyễn Đăng Khoa |

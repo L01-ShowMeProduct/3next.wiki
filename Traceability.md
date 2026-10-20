@@ -2,16 +2,16 @@
 
 Chuỗi: **Evidence → User Need → Requirement → User Story → MVP Feature → User Flow → Development Task**.
 
-> **Lưu ý về bằng chứng:** cột Evidence ghi **Form** = khảo sát Google Form 12 sinh viên ([[User Research]], mục 3.1, phần lớn là lời tự kể hoặc dự đoán nên yếu), **D** = desk research ([[Existing Solutions]]), **H** = giả định của nhóm chưa kiểm chứng. Phỏng vấn chưa thực hiện. Khi có phỏng vấn, bổ sung mã tham chiếu như `P3`, `P5`.
+> **Lưu ý về bằng chứng:** cột Evidence ghi **Form** = khảo sát Google Form 14 sinh viên ([[User Research]], mục 3.1, phần lớn là lời tự kể hoặc dự đoán nên yếu), **D** = desk research ([[Existing Solutions]]), **H** = giả định của nhóm chưa kiểm chứng. Phỏng vấn chưa thực hiện. Khi có phỏng vấn, bổ sung mã tham chiếu như `P3`, `P5`.
 
 ## Nhu cầu
 
 | ID | Nhu cầu | Bằng chứng hiện có |
 |---|---|---|
-| N1 | Gom việc từ nhiều nguồn nhanh, không nhập tay | Form: 11/12 nhận task từ ≥4 nguồn; 3/12 phiền vì phải nhập nhiều bước. D: các app task hiện yêu cầu tự nhập hoặc tự đặt ưu tiên |
-| N2 | Ghi lại việc khi không tiện gõ | Form (yếu): 9/12 đang bận khi nhận việc, 6/12 mất thời gian mở app, nhưng chỉ 1/12 thích nói hơn gõ. D: Todoist Ramble và Siri đã có voice |
-| N3 | Biết nên làm việc nào trước | Form: 11/12 cần ít nhất vài phút để chọn, 4/12 phải liệt kê hoặc bị rối; AI Top 3 là chức năng được chọn nhiều nhất (6/12, dự đoán). D: chưa app phổ thông nào tự chọn Top N |
-| N4 | Giữ quyền kiểm soát và tin kết quả AI | Form (dự đoán): nếu AI sai, 7/12 bỏ qua đề xuất; 6/12 muốn thấy lý do; 3/12 lo AI ghi sai |
+| N1 | Gom việc từ nhiều nguồn nhanh, không nhập tay | Form: 13/14 nhận task từ ≥4 nguồn; 4/14 phiền vì phải nhập nhiều bước. D: các app task hiện yêu cầu tự nhập hoặc tự đặt ưu tiên |
+| N2 | Ghi lại việc khi không tiện gõ | Form (yếu): 10/14 đang bận khi nhận việc, 7/14 mất thời gian mở app, nhưng chỉ 1/14 thích nói hơn gõ. D: Todoist Ramble và Siri đã có voice |
+| N3 | Biết nên làm việc nào trước | Form: 13/14 cần ít nhất vài phút để chọn, 5/14 phải liệt kê hoặc bị rối; AI đề xuất 3 việc được 6/14 chọn là chức năng giải quyết vấn đề nhất (dự đoán). D: chưa app phổ thông nào tự chọn Top N |
+| N4 | Giữ quyền kiểm soát và tin kết quả AI | Form (dự đoán): nếu AI sai, 8/14 bỏ qua đề xuất; 7/14 muốn thấy lý do; 4/14 lo AI ghi sai hoặc không đủ ngữ cảnh |
 | N5 | Được nhắc chủ động | H (A5) |
 | N6 | Xem nhanh việc cần làm không mở app | H (A6) |
 
