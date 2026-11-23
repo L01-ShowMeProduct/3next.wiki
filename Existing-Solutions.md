@@ -12,15 +12,15 @@
 
 ## 2. Bảng so sánh tính năng
 
-✅ có · ❌ không 
+Có hoặc Không cho từng tính năng.
 
 | Tính năng | Notes / Keep | Reminders | Todoist | Google Calendar | Motion | **3Next** |
 |---|---|---|---|---|---|---|
-| Nói tự nhiên → tạo task | ❌ | ✅ (Siri) | ✅ (Ramble) | ✅ (Google Assistant) | ✅  | ✅ |
-| AI tự xếp hạng ưu tiên | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Rút gọn còn Top 3 việc tiếp theo | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Hiểu tiếng Việt | No AI | No AI | ✅ | ✅ | ✅ (cơ bản, giao diện chưa hỗ trợ tiếng Việt)| ✅ |
-| Mobile-first | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Nói tự nhiên → tạo task | Không | Có (Siri) | Có (Ramble) | Có (Google Assistant) | Có | Có |
+| AI tự xếp hạng ưu tiên | Không | Không | Không | Không | Có | Có |
+| Rút gọn còn Top 3 việc tiếp theo | Không | Không | Không | Không | Không | Có |
+| Hiểu tiếng Việt | No AI | No AI | Có | Có | Có (cơ bản, giao diện chưa hỗ trợ tiếng Việt)| Có |
+| Mobile-first | Có | Có | Có | Có | Không | Có |
 | Nền tảng | Notes: Apple · Keep: đa nền tảng | Chỉ Apple | Đa nền tảng | Đa nền tảng | Web, desktop, mobile hạn chế | iOS / Android |
 | Giá | Miễn phí | Miễn phí | Free (giới hạn Ramble) / Pro trả phí | Miễn phí | Từ $19/tháng, không free | Từ **39.000 VNĐ/tháng** |
 
@@ -32,9 +32,9 @@
 
 | | Ghi nhanh | Tự quyết định làm gì trước | Phù hợp sinh viên |
 |---|---|---|---|
-| Todoist | ✅ | ❌ (user tự set priority) | ✅ |
-| Motion | ❌ | ✅ | ❌ (đắt, thiên desktop, cho dân văn phòng) |
-| **3Next** | ✅ | ✅ (AI chọn Top 3) | ✅ |
+| Todoist | Có | Không (user tự set priority) | Có |
+| Motion | Không | Có | Không (đắt, thiên desktop, cho dân văn phòng) |
+| **3Next** | Có | Có (AI chọn Top 3) | Có |
 
 ### Positioning
 
