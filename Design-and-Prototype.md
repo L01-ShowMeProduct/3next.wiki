@@ -9,7 +9,7 @@ Tóm tắt thiết kế giao diện, design system và prototype của 3Next cho
 | Thiết kế trên Figma | https://www.figma.com/design/4RREZGItQj0N0mV3ZdMH3W/Untitled--Copy-?node-id=0-1 |
 | Prototype tương tác (điểm bắt đầu: Ghi việc) | https://www.figma.com/proto/4RREZGItQj0N0mV3ZdMH3W/?page-id=0%3A1&node-id=22-681&starting-point-node-id=22%3A681&scaling=min-zoom&content-scaling=fixed&show-proto-sidebar=1 |
 | Landing page | https://l01-showmeproduct.github.io/3next/ |
-| Case study Behance | Chưa đăng, sẽ thêm link sau |
+| Case study Behance | https://www.behance.net/gallery/258883263/3Next-AI-Quick-Capture-Next-Action-Assistant |
 
 ## Cấu trúc file Figma
 
@@ -21,7 +21,7 @@ Tóm tắt thiết kế giao diện, design system và prototype của 3Next cho
 | 03 · Luồng chính | Các màn hình theo từng luồng |
 | 04 · Trạng thái, widget và thông báo | Lỗi, danh sách trống, mất mạng, widget, thông báo |
 | 05 · Prototype BTL2 | Các màn hình đã nối thành prototype, có 9 điểm bắt đầu |
-| 08 · Behance | Bản nháp case study |
+| 08 · Behance | Nội dung case study |
 
 ## Design system
 

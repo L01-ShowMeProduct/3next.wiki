@@ -16,6 +16,7 @@ Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng 
 | Thiết kế Figma | https://www.figma.com/design/4RREZGItQj0N0mV3ZdMH3W/Untitled--Copy-?node-id=0-1 |
 | Prototype tương tác | https://www.figma.com/proto/4RREZGItQj0N0mV3ZdMH3W/?page-id=0%3A1&node-id=22-681&starting-point-node-id=22%3A681&scaling=min-zoom&content-scaling=fixed&show-proto-sidebar=1 |
 | Landing page | https://l01-showmeproduct.github.io/3next/ |
+| Case study Behance | https://www.behance.net/gallery/258883263/3Next-AI-Quick-Capture-Next-Action-Assistant |
 | Bằng chứng nghiên cứu | [[User Research]], [[Survey Form]] và [[Interview Guide]] |
 
 ## Mục lục tài liệu
