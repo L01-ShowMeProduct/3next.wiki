@@ -2,7 +2,7 @@
 
 Chuỗi: **Evidence → User Need → Requirement → User Story → MVP Feature → User Flow → Development Task**.
 
-> **Lưu ý về bằng chứng:** cột Evidence ghi **Form** = khảo sát Google Form 14 sinh viên ([[User Research]], mục 3.1, phần lớn là lời tự kể hoặc dự đoán nên yếu), **D** = desk research ([[Existing Solutions]]), **H** = giả định của nhóm chưa kiểm chứng. Phỏng vấn chưa thực hiện. Khi có phỏng vấn, bổ sung mã tham chiếu như `P3`, `P5`.
+> **Lưu ý về bằng chứng:** cột Evidence ghi **Form** = khảo sát Google Form 14 sinh viên ([[User Research]], mục 3.1, phần lớn là lời tự kể hoặc dự đoán nên yếu), **D** = desk research ([[Existing Solutions]]), **H** = giả định của nhóm chưa kiểm chứng. **M1 đến M5** = phỏng vấn 5 sinh viên ngày 20/10/2026 ([[User Research]], mục 3.2). Các dòng bên dưới chủ yếu vẫn ghi Form, D, H, chưa gắn mã M vào từng dòng.
 
 ## Nhu cầu
 
