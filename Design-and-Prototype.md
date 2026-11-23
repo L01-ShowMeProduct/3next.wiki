@@ -1,6 +1,6 @@
 # Design & Prototype
 
-Trang này tóm tắt thiết kế giao diện, design system và prototype của 3Next (Assignment 2). Chi tiết nằm trong file Figma.
+Tóm tắt thiết kế giao diện, design system và prototype của 3Next cho Assignment 2. Chi tiết xem trong file Figma.
 
 ## Liên kết
 
@@ -9,7 +9,7 @@ Trang này tóm tắt thiết kế giao diện, design system và prototype củ
 | Thiết kế trên Figma | https://www.figma.com/design/4RREZGItQj0N0mV3ZdMH3W/Untitled--Copy-?node-id=0-1 |
 | Prototype tương tác (điểm bắt đầu: Ghi việc) | https://www.figma.com/proto/4RREZGItQj0N0mV3ZdMH3W/?page-id=0%3A1&node-id=22-681&starting-point-node-id=22%3A681&scaling=min-zoom&content-scaling=fixed&show-proto-sidebar=1 |
 | Landing page | https://l01-showmeproduct.github.io/3next/ |
-| Case study Behance | Đang hoàn thiện, link sẽ được thêm khi đăng |
+| Case study Behance | Chưa đăng, sẽ thêm link sau |
 
 ## Cấu trúc file Figma
 
@@ -73,11 +73,11 @@ Prototype có 9 điểm bắt đầu, mỗi điểm là một luồng. Chi tiế
 - **Câu gốc không bao giờ bị mất.** Khi lỗi hoặc mất mạng, câu đã nhập vẫn được giữ để thử lại hoặc chỉnh.
 - **Có đường thoát khi mất mạng.** Nút "Tách trên máy" cho phép tiếp tục mà không cần kết nối.
 - **Xin quyền có giải thích.** Hộp thoại nói rõ vì sao cần micro, và có đường đi tiếp khi bị từ chối.
-- **Giao diện nhẹ, chữ rõ.** Tông xanh nhạt, chữ lớn, vì người dùng thường ghi việc lúc đang di chuyển hoặc giữa giờ học.
+- **Giao diện nhẹ, chữ rõ.** Tông xanh nhạt, chữ lớn, vì sinh viên hay ghi việc lúc đang đi hoặc giữa giờ học.
 
 ## Rà soát khả năng truy cập
 
-Nhóm kiểm tra các số đo từ file Figma. Đây là kết quả rà soát thiết kế, **không phải kết quả từ người dùng**.
+Các số đo dưới đây lấy từ file Figma. Đây là kết quả tự rà soát thiết kế, **không phải kết quả từ người dùng**.
 
 | Hạng mục | Kết quả | Cần cải thiện |
 |---|---|---|
@@ -96,4 +96,4 @@ Nhóm kiểm tra các số đo từ file Figma. Đây là kết quả rà soát 
 | Nút trên widget | "Ghi nhanh" (micro) và "Mở 3Next" | Nút tích hoàn thành từng việc, nút làm mới, vạch màu ưu tiên |
 | Widget trên màn hình khóa | Có màn hình W02 | Không làm. Android điện thoại thường không có widget trên màn hình khóa, nên W02 là hướng thiết kế tham khảo |
 
-Hai điểm trên cần được thống nhất trước khi làm Assignment 3, và mọi thay đổi sẽ được ghi vào [[Changes since Assignment 1]].
+Hai điểm này cần thống nhất lại trước Assignment 3. Thay đổi nào có sẽ ghi ở [[Changes since Assignment 1]].

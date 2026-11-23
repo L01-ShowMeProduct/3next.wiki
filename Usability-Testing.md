@@ -6,7 +6,7 @@ Kế hoạch và kịch bản kiểm thử prototype 3Next với người dùng 
 
 ## Mục tiêu
 
-Tìm hiểu người dùng thật sự làm gì khi dùng prototype, không phải hỏi họ có thích giao diện hay không.
+Xem người dùng làm gì khi dùng prototype, không phải hỏi họ có thích giao diện không.
 
 1. Người dùng có hoàn thành luồng ghi việc, xác nhận, rồi xem Top 3 mà không cần hướng dẫn không?
 2. Họ có hiểu lý do xếp hạng của Top 3 không?
