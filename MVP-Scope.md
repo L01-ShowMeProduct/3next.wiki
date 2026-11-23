@@ -24,11 +24,11 @@ Ghi lại nhanh những việc vừa nhận được và biết ngay nên làm v
 
 Lý do chi tiết từng feature: [[Impact-Effort Matrix]].
 
-## Tính năng sau MVP lõi (có điều kiện)
+## Widget Android (F8)
 
-| ID | Feature | Điều kiện đưa vào |
+| ID | Feature | Ghi chú |
 |---|---|---|
-| F8 | Widget Top 3 trên màn hình chính **Android** | Làm **sau khi** F1–F7 chạy ổn, và chỉ giữ nếu phỏng vấn cho thấy nhu cầu (A6). Rủi ro: cần code native Kotlin/XML. Không làm widget lock screen iOS (cần Mac). Truy vết: US8, N6 |
+| F8 | Widget Top 3 trên màn hình chính Android | Nằm trong phạm vi MVP từ Assignment 2. Đã có bản demo trong `android-widget/`. Nhu cầu của người dùng (A6) sẽ được kiểm tra trong [[Usability Testing]]. Rủi ro: cần code native Kotlin hoặc XML. Truy vết: US8, N6. Xem [[Changes since Assignment 1]] |
 
 ## Loại khỏi MVP
 
@@ -37,7 +37,7 @@ Lý do chi tiết từng feature: [[Impact-Effort Matrix]].
 - Theo dõi thói quen
 - Cộng tác nhóm / mạng xã hội
 - Quản lý dự án nâng cao
-- Widget lock screen iOS
+- Widget trên màn hình khóa (Android điện thoại thường không hỗ trợ, iOS cần máy Mac)
 
 ## Rủi ro và giả định chưa giải quyết
 
@@ -48,7 +48,7 @@ Lý do chi tiết từng feature: [[Impact-Effort Matrix]].
 | Người dùng không tin thứ tự Top 3 | A2 | Hiển thị lý do xếp hạng, cho phép đổi thứ tự |
 | Notification bị hệ thống chặn | A5 | Test trên thiết bị Android thật |
 | Chi phí gọi LLM tăng | Chi phí | Giới hạn lượt gọi, dùng Cloud Function làm proxy |
-| Widget tốn quá nhiều thời gian | F8 | Chỉ làm khi lõi xong, sẵn sàng cắt |
+| Widget là code native, khó tích hợp với app React | F8 | Đã có bản demo native. Thống nhất cách tích hợp khi làm Assignment 3 |
 
 ## Kích thước MVP
 

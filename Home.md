@@ -2,7 +2,7 @@
 
 > **Slogan: _Capture less. Think less. Know what to do next._**
 
-Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng trên Thiết bị Di động (CO3043)**, Assignment 1 – Product Discovery & Foundation.
+Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng trên Thiết bị Di động (CO3043)**, Assignment 1 (Product Discovery & Foundation) và Assignment 2 (Product Design, Prototyping & Validation).
 
 3Next giúp sinh viên có lịch dày ghi lại task/deadline bằng giọng nói hoặc text. AI tách nội dung thành task, deadline, mức ưu tiên và luôn chỉ hiển thị **3 việc nên làm tiếp theo**.
 
@@ -13,6 +13,9 @@ Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng 
 | GitHub Organization | https://github.com/L01-ShowMeProduct |
 | Repository | https://github.com/L01-ShowMeProduct/3next |
 | GitHub Project (board) | https://github.com/orgs/L01-ShowMeProduct/projects/1 |
+| Thiết kế Figma | https://www.figma.com/design/4RREZGItQj0N0mV3ZdMH3W/Untitled--Copy-?node-id=0-1 |
+| Prototype tương tác | https://www.figma.com/proto/4RREZGItQj0N0mV3ZdMH3W/?page-id=0%3A1&node-id=22-681&starting-point-node-id=22%3A681&scaling=min-zoom&content-scaling=fixed&show-proto-sidebar=1 |
+| Landing page | https://l01-showmeproduct.github.io/3next/ |
 | Bằng chứng nghiên cứu | [[User Research]], [[Survey Form]] và [[Interview Guide]] |
 
 ## Mục lục tài liệu
@@ -30,10 +33,14 @@ Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng 
 | 9 | [[Impact-Effort Matrix]] | Ma trận ưu tiên feature |
 | 10 | [[MVP Scope]] | Phạm vi MVP, rủi ro, phần loại trừ |
 | 11 | [[User Stories]] | User stories truy vết được tới nhu cầu |
-| 12 | [[User Flows]] | Hai flow quan trọng của MVP |
+| 12 | [[User Flows]] | Các luồng của MVP, gồm luồng lỗi, mất mạng và quyền |
 | 13 | [[Project Plan]] | Milestone, phân công, backlog task |
 | — | [[Survey Form]] | Khảo sát Google Form (nguồn bằng chứng bổ sung) |
-| — | [[Traceability]] | Chuỗi Evidence → Need → Requirement → Story → Feature → Flow → Task |
+| — | [[Traceability]] | Chuỗi Evidence → Need → Requirement → Story → Feature → Flow → Task, và màn hình Figma |
+| — | [[Design and Prototype]] | Thiết kế, design system, prototype, các trạng thái, rà soát khả năng truy cập |
+| — | [[Changes since Assignment 1]] | Các thay đổi so với Assignment 1 và lý do |
+| — | [[Usability Testing]] | Kế hoạch, nhiệm vụ và mẫu ghi chép kiểm thử với người dùng |
+| — | [[AI Usage]] | Công khai việc dùng AI trong dự án |
 
 ## Thành viên
 

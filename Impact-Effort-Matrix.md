@@ -19,14 +19,14 @@ User capture một câu nói hoặc dòng chữ lộn xộn, và ngay lập tứ
 | F5 | Xếp hạng và màn hình Top 3 | High |High | Có |
 | F6 | Đánh dấu hoàn thành task | High| Low| Có |
 | F7 | Push notification khi có việc gấp | High |Medium | Có |
-| F8 | Widget Top 3 (Android) | Chưa rõ (cần kiểm chứng A6) | High | Sau MVP lõi, có điều kiện |
+| F8 | Widget Top 3 (Android) | Cao theo đánh giá của nhóm, chờ kiểm chứng (A6) | High | Có |
 
 ## Impact-Effort Matrix
 
 |  | **Low Effort** | **High Effort** |
 |---|---|---|
-| **High Impact** | Quick wins: F1 Capture text, F2 Capture voice, F4 Xác nhận/sửa task, F6 Đánh dấu hoàn thành | Major projects: F3 AI tách task, F5 Xếp hạng + Top 3, F7 Push notification |
-| **Low Impact** | Fill-ins: Habit tracking, Chuỗi hằng ngày, Báo cáo tổng hợp | Hoãn: F8 Widget Android, làm sau F1–F7. Bỏ qua: Widget lock screen iOS, Full note-taking, Full calendar, Team collaboration/social, Advanced project management |
+| **High Impact** | Quick wins: F1 Capture text, F2 Capture voice, F4 Xác nhận/sửa task, F6 Đánh dấu hoàn thành | Major projects: F3 AI tách task, F5 Xếp hạng + Top 3, F7 Push notification, F8 Widget Android |
+| **Low Impact** | Fill-ins: Habit tracking, Chuỗi hằng ngày, Báo cáo tổng hợp | Bỏ qua: Widget trên màn hình khóa, Full note-taking, Full calendar, Team collaboration/social, Advanced project management |
 
 ![Impact-Effort Matrix](https://github.com/L01-ShowMeProduct/3next/raw/develop/docs/assets/impact-effort-matrix.png)
 
@@ -45,7 +45,7 @@ User capture một câu nói hoặc dòng chữ lộn xộn, và ngay lập tứ
 
 - **F7 – Push notification khi có việc gấp (High / Medium).** Đây là giá trị mobile thứ hai (nhắc chủ động, user không cần tự nhớ mở app) và là bước cuối của core flow. Với MVP chỉ cần bản đơn giản: thông báo khi task sắp đến hạn hoặc có ưu tiên cao, chưa cần tùy chỉnh phức tạp. Notification cũng giúp user quay lại dùng mỗi ngày, hỗ trợ chỉ số số ngày sử dụng liên tiếp.
 
-- **F8 – Widget Top 3 Android (impact chưa rõ / High effort)** hoãn sang sau MVP lõi và chỉ làm khi có bằng chứng (A6). Nhóm vẫn muốn làm widget. Chỉ làm Android, vì lock screen iOS cần Mac. Widget tiện lợi và là một phần của giá trị mobile, nhưng nó chỉ là kênh hiển thị lại cùng thông tin Top 3. Nó không ảnh hưởng đến việc kiểm chứng core hypothesis, trong khi effort cao (code native riêng cho từng nền tảng, đồng bộ dữ liệu, giới hạn cập nhật của hệ điều hành). Nếu phỏng vấn và prototype cho thấy nhu cầu xem nhanh Top 3 thì bổ sung ở milestone Beta. Xem [[MVP Scope]].
+- **F8 – Widget Top 3 Android (High / High).** Nhóm đưa widget vào MVP vì đây là giá trị đặc trưng của mobile: xem 3 việc ngay trên màn hình chính mà không cần mở app. Effort cao vì cần code native riêng cho Android. Nhu cầu thực tế (A6) chưa được khảo sát nên sẽ kiểm tra trong [[Usability Testing]]. Không làm widget trên màn hình khóa vì Android điện thoại thường không hỗ trợ. Xem [[MVP Scope]].
 
 ## Không đưa vào MVP
 

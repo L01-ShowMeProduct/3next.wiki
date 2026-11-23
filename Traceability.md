@@ -31,3 +31,19 @@ Chuỗi: **Evidence → User Need → Requirement → User Story → MVP Feature
 | A1 | Thu thập bằng chứng nghiên cứu | — | — | — | T12 |
 
 Danh sách task đầy đủ và người phụ trách: [[Project Plan]].
+
+## Từ tính năng đến màn hình Figma
+
+| Feature | User story | Màn hình trong prototype |
+|---|---|---|
+| F1 Ghi bằng chữ | US1 | G01 Ghi việc trống, G02 Ghi việc có nội dung |
+| F2 Ghi bằng giọng nói | US2 | G03 Đang ghi âm, G04 Xem lại lời nói, P01 và P02 (quyền micro) |
+| F3 AI tách việc | US3 | G05 Đang xử lý, G05e (lỗi), G05o (mất kết nối), E01 và E03 |
+| F4 Xác nhận và sửa | US4 | X01 Xác nhận 4 việc, X02 và X02b Chỉnh hạn, X03 Xác nhận sau chỉnh |
+| F5 Top 3 kèm lý do | US5 | T01 Top 3, T02 Tất cả |
+| F6 Hoàn thành | US6 | T03 Top 3 sau hoàn thành, T04 Đã xong, T05 Tất cả sau hoàn thành |
+| F7 Nhắc việc | US7 | N01 Nhắc việc sắp đến hạn |
+| F8 Widget | US8 | W01 Widget màn hình chính. W02 (màn hình khóa) chỉ để tham khảo |
+| Trạng thái trống | US5 | E02 Danh sách trống |
+
+Các luồng tương ứng ở [[User Flows]], chi tiết thiết kế ở [[Design and Prototype]].
