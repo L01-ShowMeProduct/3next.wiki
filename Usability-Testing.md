@@ -2,7 +2,7 @@
 
 Kế hoạch và kịch bản kiểm thử prototype 3Next với người dùng ngoài nhóm (Assignment 2, mục 3.5).
 
-**Trạng thái: kế hoạch đã sẵn sàng, chưa thực hiện kiểm thử.** Kết quả sẽ được ghi vào mục "Kết quả" bên dưới sau khi nhóm kiểm thử với người thật.
+**Trạng thái: đã kiểm thử với 5 người dùng thật.** Chi tiết phiếu ghi chép nằm ở [[Usability Test Sheets]]; tóm tắt ở mục "Kết quả" bên dưới.
 
 ## Mục tiêu
 
@@ -78,15 +78,28 @@ Phân loại mỗi vấn đề tìm thấy:
 
 ## Kết quả
 
-Chưa có. Nhóm sẽ cập nhật sau khi kiểm thử, gồm:
+5 sinh viên ngoài nhóm (P01 đến P05, năm 1 đến năm 4), 3 buổi trực tiếp và 2 buổi qua video. Tất cả đồng ý cho trích dẫn ẩn danh. Chi tiết: [[Usability Test Sheets]].
 
-- Danh sách người tham gia (P01, P02, P03...), thời điểm và hình thức kiểm thử.
-- Tỉ lệ hoàn thành từng nhiệm vụ và các điểm kẹt.
-- Trích dẫn đã được người tham gia đồng ý cho sử dụng.
-- Hạn chế của đợt kiểm thử (số người ít, cách chọn người).
+| Nhiệm vụ | Hoàn thành không cần gợi ý | TB giây | TB điểm khó (1 đến 7) |
+|---|---|---|---|
+| T1 Ghi việc | 4/5 | 54,2 | 5,8 |
+| T2 Sửa hạn | 4/5 | 37,0 | 5,8 |
+| T3 Top 3 và lý do | 4/5 | 28,6 | 6,2 |
+| T4 Đánh dấu xong, hoàn tác | 2/5 | 52,0 | 4,4 |
+| T5 Xử lý lỗi | 5/5 | 19,4 | 6,4 |
+| T6 Mất mạng | 2/5 (1 người không hoàn thành) | 52,5 | 4,2 |
+
+Điểm chính:
+
+- 4/5 người tin Top 3 hoặc tin một phần vì có dòng lý do; 4/5 hiểu và muốn dùng widget (A6).
+- Vấn đề lớn nhất ở T4: nút tích nhỏ (32 px) và Hoàn tác biến mất nhanh, 3/5 người gặp.
+- "Tách trên máy" (T6) khó hiểu, P04 không hoàn thành.
+- Hạn chế: chỉ 5 người, toàn sinh viên, 2 buổi qua video. Xem mục 7 của [[Usability Test Sheets]].
 
 ## Cải tiến thiết kế
 
-Sẽ ghi sau khi có kết quả. Yêu cầu: chọn ít nhất một vấn đề thật từ buổi kiểm thử, mô tả thay đổi và lý do, và nếu kiểm thử lại thì ghi kết quả.
+**Vấn đề được chọn:** nút tích hoàn thành nhỏ và Hoàn tác biến mất nhanh (T4, 3/5 người gặp, chỉ 2/5 làm được không cần gợi ý).
+
+**Thay đổi:** mở vùng bấm nút tích lên ít nhất 44 px; giữ Hoàn tác khoảng 8 giây và tăng độ nổi. Bằng chứng và lý do ở mục 6 của [[Usability Test Sheets]]. Chưa kiểm thử lại.
 
 Ngoài ra, nhóm đã tự rà soát thiết kế và tìm ra một số điểm cần sửa về khả năng truy cập (độ tương phản, vùng bấm). Xem [[Design and Prototype]]. Các điểm này đến từ rà soát thiết kế, không tính là cải tiến dựa trên bằng chứng từ người dùng.
