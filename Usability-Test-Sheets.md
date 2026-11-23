@@ -4,6 +4,10 @@ Tóm tắt quan sát và trao đổi với **3 người**, ký hiệu A, B, C. N
 
 [Prototype ban đầu được dùng để thử](https://www.figma.com/proto/7Hcd8Lb03KcxZkjDCdDmAt/Untitled--Copy---Copy-?node-id=22-1113&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=22%3A681).
 
+## Bối cảnh ghi nhận
+
+Cả 3 người thử trực tiếp trên prototype Figma ban đầu. Nhóm quan sát thao tác và trao đổi về những điểm chưa rõ. Ngày thử, cách tuyển và thông tin nền của người tham gia chưa được ghi cụ thể trong tài liệu hiện có.
+
 ## Nội dung thử
 
 Dùng nội dung mẫu để tách việc → sửa hạn “Gửi slide cho nhóm” sang 17:00 rồi lưu → đánh dấu việc gửi slide đã hoàn thành.

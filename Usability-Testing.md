@@ -4,6 +4,14 @@ Nhóm cho **3 người (A, B, C) dùng thử trực tiếp prototype ban đầu*
 
 [Prototype được dùng để kiểm thử](https://www.figma.com/proto/7Hcd8Lb03KcxZkjDCdDmAt/Untitled--Copy---Copy-?node-id=22-1113&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=22%3A681).
 
+## Mục tiêu và cách thực hiện
+
+Kiểm tra người dùng có hiểu và thao tác được luồng ghi việc → chỉnh sửa → xác nhận → hoàn thành; nhận diện những điểm thiếu tương tác hoặc gây khó khăn trong prototype.
+
+- Có 3 người tham gia, ký hiệu A, B, C để ẩn danh.
+- Thực hiện trực tiếp với prototype Figma ban đầu; nhóm quan sát thao tác và trao đổi về những điểm chưa rõ.
+- Thông tin hiện có chưa ghi cụ thể ngày thử, cách tuyển người tham gia, quan hệ với nhóm và mức độ phù hợp với người dùng mục tiêu. Các thông tin này cần được nhóm xác nhận nếu bổ sung vào báo cáo.
+
 ## Nội dung thử
 
 1. Dùng nội dung mẫu để tách công việc.
@@ -23,6 +31,13 @@ Cả 3 người không đưa ra nhận xét về phần nhìn của giao diện.
 ## Bổ sung từ quá trình nhóm tự rà soát
 
 Khi hoàn thiện lại prototype, nhóm bổ sung trạng thái trống riêng cho các tab **Tất cả**, **Đã xong** và các nhánh mô phỏng **thứ tự Top 3 thay đổi theo mức ưu tiên**. Đây là những điểm nhóm tự suy xét bổ sung, không phải phát hiện trực tiếp từ 3 người thử.
+
+## Giới hạn
+
+- Lượt thử gồm 3 người và tập trung vào một số nhiệm vụ trên prototype ban đầu, chưa bao phủ toàn bộ trải nghiệm.
+- Ghi nhận chủ yếu là hành vi quan sát và phản hồi trực tiếp; không có số liệu thời gian, điểm đánh giá hoặc tỷ lệ hoàn thành được thu thập để tổng hợp.
+- Các phát hiện giúp hoàn thiện khả năng sử dụng của prototype, chưa đủ để kết luận về nhu cầu sử dụng, giá trị sản phẩm hoặc độ chính xác của AI khi chạy thực tế.
+- Tài liệu hiện chưa có kết quả kiểm thử lại bản cải tiến.
 
 ## Kết quả & quyết định
 
