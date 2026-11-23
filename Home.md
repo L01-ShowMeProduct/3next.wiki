@@ -1,6 +1,7 @@
 # 3Next — AI Quick Capture & Next Action Assistant
 
 > **Slogan: _Capture less. Think less. Know what to do next._**
+> **Tiếng Việt: _Nói 1 câu, biết ngay 3 việc cần làm tiếp_**
 
 Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng trên Thiết bị Di động (CO3043)**, Assignment 1 (Product Discovery & Foundation) và Assignment 2 (Product Design, Prototyping & Validation).
 
@@ -51,4 +52,4 @@ Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng 
 | Ngô Quý Chính | 2410405 | [@Smokiestfox](https://github.com/Smokiestfox) | Leader, Research, QA & Docs |
 | Phạm Nguyễn Đăng Khoa | 2311636 | [@karmavt123](https://github.com/karmavt123) | Mobile UI & Voice |
 | Bùi Trung Quân | 2312817 | [@quanbuitrung23128-design](https://github.com/quanbuitrung23128-design) | AI Integration |
-| Phạm Tấn Thành | 2313140 | [@PhamTanThanh2005](https://github.com/PhamTanThanh2005) | Backend & Notification |
+| Phạm Tấn Thành | 2313140 | [@pthanh1801](https://github.com/pthanh1801) | Backend & Notification |
