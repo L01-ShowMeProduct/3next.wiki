@@ -1,6 +1,7 @@
 # 3Next — AI Quick Capture & Next Action Assistant
 
 > **Slogan: _Capture less. Think less. Know what to do next._**
+
 > **Tiếng Việt: _Nói 1 câu, biết ngay 3 việc cần làm tiếp_**
 
 Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng trên Thiết bị Di động (CO3043)**, Assignment 1 (Product Discovery & Foundation) và Assignment 2 (Product Design, Prototyping & Validation).
