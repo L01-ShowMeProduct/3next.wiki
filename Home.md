@@ -35,12 +35,13 @@ Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng 
 | 11 | [[User Stories]] | User stories truy vết được tới nhu cầu |
 | 12 | [[User Flows]] | Các luồng của MVP, gồm luồng lỗi, mất mạng và quyền |
 | 13 | [[Project Plan]] | Milestone, phân công, backlog task |
-| — | [[Survey Form]] | Khảo sát Google Form (nguồn bằng chứng bổ sung) |
-| — | [[Traceability]] | Chuỗi Evidence → Need → Requirement → Story → Feature → Flow → Task, và màn hình Figma |
-| — | [[Design and Prototype]] | Thiết kế, design system, prototype, các trạng thái, rà soát khả năng truy cập |
-| — | [[Changes since Assignment 1]] | Các thay đổi so với Assignment 1 và lý do |
-| — | [[Usability Testing]] | Kế hoạch, nhiệm vụ và mẫu ghi chép kiểm thử với người dùng |
-| — | [[AI Usage]] | Công khai việc dùng AI trong dự án |
+| 14 | [[Survey Form]] | Khảo sát Google Form (nguồn bằng chứng bổ sung) |
+| 15 | [[Traceability]] | Chuỗi Evidence → Need → Requirement → Story → Feature → Flow → Task, và màn hình Figma |
+| 16 | [[Design and Prototype]] | Thiết kế, design system, prototype, các trạng thái, rà soát khả năng truy cập |
+| 17 | [[Changes since Assignment 1]] | Các thay đổi so với Assignment 1 và lý do |
+| 18 | [[Usability Testing]] | Kế hoạch, nhiệm vụ và mẫu ghi chép kiểm thử với người dùng |
+| 19 | [[Usability Test Sheets]] | Mẫu ghi chép và bảng tổng hợp kết quả kiểm thử |
+| 20 | [[AI Usage]] | Công khai việc dùng AI trong dự án |
 
 ## Thành viên
 
