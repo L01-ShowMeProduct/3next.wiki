@@ -56,6 +56,8 @@ Tìm hiểu người dùng thật sự làm gì khi dùng prototype, không ph�
 
 ## Cách ghi chép
 
+Mẫu đầy đủ để in hoặc sao chép nằm ở [[Usability Test Sheets]]. Bảng tóm tắt dưới đây chỉ để tham khảo.
+
 Mỗi người một bảng:
 
 | Nhiệm vụ | Hoàn thành (có, có sau khi bị kẹt, không) | Thời gian | Điểm kẹt hoặc hiểu nhầm | Câu nói đáng nhớ | Điểm khó (1 đến 7) |
