@@ -1,12 +1,12 @@
 # Ghi nhận kiểm thử trực tiếp
 
-Tóm tắt quan sát và trao đổi với **3 người**, ký hiệu A, B, C. Nội dung dưới đây diễn giải lại ghi nhận, không phải trích dẫn nguyên văn.
+Tóm tắt quan sát và trao đổi với **3 sinh viên năm 3**: A là Nguyễn Tiến Nam; B và C giữ ẩn danh. Nội dung dưới đây diễn giải lại ghi nhận, không phải trích dẫn nguyên văn.
 
 [Prototype ban đầu được dùng để thử](https://www.figma.com/proto/7Hcd8Lb03KcxZkjDCdDmAt/Untitled--Copy---Copy-?node-id=22-1113&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=22%3A681).
 
 ## Bối cảnh ghi nhận
 
-Cả 3 người thử trực tiếp trên prototype Figma ban đầu. Nhóm quan sát thao tác và trao đổi về những điểm chưa rõ. Ngày thử, cách tuyển và thông tin nền của người tham gia chưa được ghi cụ thể trong tài liệu hiện có.
+Cả 3 người thử trực tiếp trên prototype Figma ban đầu. Nhóm quan sát thao tác và trao đổi về những điểm chưa rõ. Ngày thử, cách tuyển và quan hệ với nhóm chưa được ghi cụ thể trong tài liệu hiện có.
 
 ## Nội dung thử
 

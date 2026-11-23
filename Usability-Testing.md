@@ -8,9 +8,9 @@ Nhóm cho **3 người (A, B, C) dùng thử trực tiếp prototype ban đầu*
 
 Kiểm tra người dùng có hiểu và thao tác được luồng ghi việc → chỉnh sửa → xác nhận → hoàn thành; nhận diện những điểm thiếu tương tác hoặc gây khó khăn trong prototype.
 
-- Có 3 người tham gia, ký hiệu A, B, C để ẩn danh.
+- Có 3 người tham gia, đều là sinh viên năm 3: A là Nguyễn Tiến Nam; B và C giữ ẩn danh.
 - Thực hiện trực tiếp với prototype Figma ban đầu; nhóm quan sát thao tác và trao đổi về những điểm chưa rõ.
-- Thông tin hiện có chưa ghi cụ thể ngày thử, cách tuyển người tham gia, quan hệ với nhóm và mức độ phù hợp với người dùng mục tiêu. Các thông tin này cần được nhóm xác nhận nếu bổ sung vào báo cáo.
+- Thông tin hiện có chưa ghi cụ thể ngày thử, cách tuyển người tham gia và quan hệ với nhóm. Các thông tin này cần được nhóm xác nhận nếu bổ sung vào báo cáo.
 
 ## Nội dung thử
 
