@@ -97,7 +97,7 @@ Giả định A6 (widget): 4/5 người hiểu và muốn dùng (P03 sợ rối 
 | Bằng chứng | P01, P03, P04 (3/5) bị kẹt ở T4. T4 chỉ 2/5 làm được không cần gợi ý, điểm khó trung bình 4,4 (thấp nhì sau T6). Trích dẫn: "Mình bấm cái tích mà nó nhỏ quá, phải bấm hai lần." (P01); "Hoàn tác biến mất nhanh quá, mình chưa kịp đọc." (P03). Khớp mục rà soát truy cập đã có trong [[Design and Prototype]] (vùng bấm 32 px) |
 | Thay đổi thiết kế | Mở vùng bấm nút tích lên ≥ 44 px; giữ Hoàn tác khoảng 8 giây và tăng độ nổi |
 | Lý do chọn cách sửa này | Hai vấn đề cùng nằm ở T4, nhiều người gặp nhất (3/5) và sửa nhỏ, ít rủi ro. Cũng là hành động người dùng làm hằng ngày nên ảnh hưởng lớn |
-| Ảnh trước và sau (link Figma) | Bổ sung sau khi cập nhật thiết kế |
+| Ảnh trước và sau (link Figma) | [File thiết kế](https://www.figma.com/design/4RREZGItQj0N0mV3ZdMH3W/Untitled--Copy-?node-id=0-1&m=dev); [Prototype](https://www.figma.com/proto/4RREZGItQj0N0mV3ZdMH3W/Untitled--Copy-?node-id=22-681&m=dev&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=22%3A681&show-proto-sidebar=1&t=NrhwIXUr17bEmz6Z-1) |
 | Kiểm thử lại? Kết quả | Chưa kiểm thử lại |
 
 Vấn đề kế tiếp nên xử lý: #5 ("Tách trên máy"). Đây là vấn đề duy nhất ở mức Chặn (P04 không hoàn thành T6) và 3/5 người gặp, nhưng T6 là nhiệm vụ phụ (làm nếu còn thời gian) nên xếp sau #1 và #2.
