@@ -25,7 +25,7 @@ Dùng nội dung mẫu để tách việc → sửa hạn “Gửi slide cho nh�
 [Minh chứng khảo sát — Huỳnh Nhật Anh, sinh viên năm 3](https://drive.google.com/file/d/15Uo8cooacWiAPEr6JMJMf4iYRSNJXGjj/view?usp=sharing).
 
 1. Đa dạng cách nhập: hỗ trợ PDF, DOC, ảnh và ngữ cảnh cá nhân nếu có.
-2. Thiết kế chọn thời gian dạng “clock slide”.
+2. Thiết kế bộ chọn giờ/phút dạng cuộn: cuộn riêng từng cột giờ và phút để chọn thời gian mong muốn.
 3. Thiết kế chọn độ ưu tiên dạng thanh trượt theo nấc (Discrete Slider), tương tự thanh chỉnh mức suy luận của ChatGPT.
 
 Đây là các đề xuất được ghi nhận để cân nhắc, chưa phải các thay đổi đã triển khai. Bản cải tiến hiện dùng bộ chọn giờ/phút riêng và các nút ưu tiên Cao/Vừa/Thấp. Nhóm cần cân nhắc phạm vi MVP trước khi mở rộng nguồn nhập.

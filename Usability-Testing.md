@@ -30,7 +30,7 @@ Kiểm tra người dùng có hiểu và thao tác được luồng ghi việc �
 
 [Minh chứng khảo sát — Huỳnh Nhật Anh, sinh viên năm 3](https://drive.google.com/file/d/15Uo8cooacWiAPEr6JMJMf4iYRSNJXGjj/view?usp=sharing).
 
-B đề xuất đa dạng nguồn nhập (PDF, DOC, ảnh và ngữ cảnh cá nhân nếu có), chọn thời gian dạng “clock slide” và chọn ưu tiên bằng thanh trượt theo nấc (Discrete Slider), tương tự thanh chỉnh mức suy luận của ChatGPT. Chi tiết được ghi tại [[Usability-Test-Sheets]].
+B đề xuất đa dạng nguồn nhập (PDF, DOC, ảnh và ngữ cảnh cá nhân nếu có), chọn thời gian bằng bộ chọn giờ/phút dạng cuộn và chọn ưu tiên bằng thanh trượt theo nấc (Discrete Slider), tương tự thanh chỉnh mức suy luận của ChatGPT. Chi tiết được ghi tại [[Usability-Test-Sheets]].
 
 Các ý này là đề xuất để cân nhắc, chưa được ghi nhận là đã triển khai. Thay đổi hiện tại là bộ chọn giờ/phút riêng và các nút ưu tiên Cao/Vừa/Thấp; việc mở rộng nguồn nhập cần được cân nhắc theo phạm vi MVP.
 
