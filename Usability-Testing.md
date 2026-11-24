@@ -8,7 +8,7 @@ Nhóm cho **3 người (A, B, C) dùng thử trực tiếp prototype ban đầu*
 
 Kiểm tra người dùng có hiểu và thao tác được luồng ghi việc → chỉnh sửa → xác nhận → hoàn thành; nhận diện những điểm thiếu tương tác hoặc gây khó khăn trong prototype.
 
-- Có 3 người tham gia, đều là sinh viên năm 3: A là Nguyễn Tiến Nam; B và C giữ ẩn danh.
+- Có 3 người tham gia, đều là sinh viên năm 3: A là Nguyễn Tiến Nam; B là Huỳnh Nhật Anh; C giữ ẩn danh.
 - Thực hiện trực tiếp với prototype Figma ban đầu; nhóm quan sát thao tác và trao đổi về những điểm chưa rõ.
 - Thông tin hiện có chưa ghi cụ thể ngày thử, cách tuyển người tham gia và quan hệ với nhóm. Các thông tin này cần được nhóm xác nhận nếu bổ sung vào báo cáo.
 
@@ -26,7 +26,15 @@ Kiểm tra người dùng có hiểu và thao tác được luồng ghi việc �
 | A hỏi các nút ưu tiên và “Xem lời nhắn gốc” có bấm được không. | Các điều khiển này đã xuất hiện nhưng chưa có tương tác tương ứng. | Bổ sung chọn Cao/Vừa/Thấp và mở, đóng phần lời nhắn gốc. |
 | B nhận xét phần chỉnh thời gian sơ sài, thiếu linh hoạt vì chỉ có 17:00 và 18:00. | Thiết kế bộ chọn giờ giới hạn lựa chọn. | Thiết kế lại thành bộ chọn giờ và phút riêng, bổ sung tương tác chọn thời gian. |
 
-Cả 3 người không đưa ra nhận xét về phần nhìn của giao diện. Lượt thử này chưa cung cấp kết luận về mức độ hài lòng với thiết kế thị giác.
+## Minh chứng và đề xuất của B
+
+[Minh chứng khảo sát — Huỳnh Nhật Anh, sinh viên năm 3](https://drive.google.com/file/d/15Uo8cooacWiAPEr6JMJMf4iYRSNJXGjj/view?usp=sharing).
+
+B đề xuất đa dạng nguồn nhập (PDF, DOC, ảnh và ngữ cảnh cá nhân nếu có), chọn thời gian dạng “clock slide” và chọn ưu tiên bằng thanh trượt theo nấc (Discrete Slider), tương tự thanh chỉnh mức suy luận của ChatGPT. Chi tiết được ghi tại [[Usability-Test-Sheets]].
+
+Các ý này là đề xuất để cân nhắc, chưa được ghi nhận là đã triển khai. Thay đổi hiện tại là bộ chọn giờ/phút riêng và các nút ưu tiên Cao/Vừa/Thấp; việc mở rộng nguồn nhập cần được cân nhắc theo phạm vi MVP.
+
+Chưa ghi nhận đánh giá tổng thể về tính thẩm mỹ của giao diện. Các góp ý thiết kế của B tập trung vào cách nhập và lựa chọn thông tin.
 
 ## Bổ sung từ quá trình nhóm tự rà soát
 

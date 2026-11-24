@@ -1,6 +1,6 @@
 # Ghi nhận kiểm thử trực tiếp
 
-Tóm tắt quan sát và trao đổi với **3 sinh viên năm 3**: A là Nguyễn Tiến Nam; B và C giữ ẩn danh. Nội dung dưới đây diễn giải lại ghi nhận, không phải trích dẫn nguyên văn.
+Tóm tắt quan sát và trao đổi với **3 sinh viên năm 3**: A là Nguyễn Tiến Nam; B là Huỳnh Nhật Anh; C giữ ẩn danh. Nội dung dưới đây diễn giải lại ghi nhận, không phải trích dẫn nguyên văn.
 
 [Prototype ban đầu được dùng để thử](https://www.figma.com/proto/7Hcd8Lb03KcxZkjDCdDmAt/Untitled--Copy---Copy-?node-id=22-1113&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=22%3A681).
 
@@ -17,10 +17,20 @@ Dùng nội dung mẫu để tách việc → sửa hạn “Gửi slide cho nh�
 | Người thử | Hành vi quan sát và phản hồi |
 |---|---|
 | A | Nhấn vào ô nhập trống nhưng chưa có phản hồi. Hỏi các nút ưu tiên và “Xem lời nhắn gốc” có bấm được không. |
-| B | Nhấn vào ô nhập trống nhưng chưa có phản hồi. Nhận xét phần chỉnh thời gian sơ sài, thiếu linh hoạt vì chỉ có hai lựa chọn 17:00 và 18:00. |
+| B — Huỳnh Nhật Anh | Nhấn vào ô nhập trống nhưng chưa có phản hồi. Nhận xét phần chỉnh thời gian sơ sài, thiếu linh hoạt vì chỉ có hai lựa chọn 17:00 và 18:00. Đề xuất thêm nguồn nhập và thay cách chọn thời gian, độ ưu tiên (chi tiết bên dưới). |
 | C | Nhấn vào ô nhập trống nhưng chưa có phản hồi. |
 
-Không ghi nhận nhận xét về phần nhìn từ cả 3 người. Ghi nhận hiện có tập trung vào thao tác và phản hồi trực tiếp, không có số liệu thời gian hay điểm đánh giá để tổng hợp.
+## Minh chứng và đề xuất của B
+
+[Minh chứng khảo sát — Huỳnh Nhật Anh, sinh viên năm 3](https://drive.google.com/file/d/15Uo8cooacWiAPEr6JMJMf4iYRSNJXGjj/view?usp=sharing).
+
+1. Đa dạng cách nhập: hỗ trợ PDF, DOC, ảnh và ngữ cảnh cá nhân nếu có.
+2. Thiết kế chọn thời gian dạng “clock slide”.
+3. Thiết kế chọn độ ưu tiên dạng thanh trượt theo nấc (Discrete Slider), tương tự thanh chỉnh mức suy luận của ChatGPT.
+
+Đây là các đề xuất được ghi nhận để cân nhắc, chưa phải các thay đổi đã triển khai. Bản cải tiến hiện dùng bộ chọn giờ/phút riêng và các nút ưu tiên Cao/Vừa/Thấp. Nhóm cần cân nhắc phạm vi MVP trước khi mở rộng nguồn nhập.
+
+Chưa ghi nhận đánh giá tổng thể về tính thẩm mỹ; các góp ý của B tập trung vào cách tương tác. Ghi nhận hiện có không có số liệu thời gian hay điểm đánh giá để tổng hợp.
 
 ## Quyết định sau kiểm thử
 
