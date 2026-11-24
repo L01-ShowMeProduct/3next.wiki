@@ -16,7 +16,7 @@ Dùng nội dung mẫu để tách việc → sửa hạn “Gửi slide cho nh�
 
 | Người thử | Hành vi quan sát và phản hồi |
 |---|---|
-| A | Nhấn vào ô nhập trống nhưng chưa có phản hồi. Hỏi các nút ưu tiên và “Xem lời nhắn gốc” có bấm được không. |
+| A — Nguyễn Tiến Nam| Nhấn vào ô nhập trống nhưng chưa có phản hồi. Hỏi các nút ưu tiên và “Xem lời nhắn gốc” có bấm được không. |
 | B — Huỳnh Nhật Anh | Nhấn vào ô nhập trống nhưng chưa có phản hồi. Nhận xét phần chỉnh thời gian sơ sài, thiếu linh hoạt vì chỉ có hai lựa chọn 17:00 và 18:00. Đề xuất thêm nguồn nhập và thay cách chọn thời gian, độ ưu tiên (chi tiết bên dưới). |
 | C | Nhấn vào ô nhập trống nhưng chưa có phản hồi. |
 
