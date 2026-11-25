@@ -28,7 +28,7 @@ Lý do chi tiết từng feature: [[Impact-Effort Matrix]].
 
 | ID | Feature | Ghi chú |
 |---|---|---|
-| F8 | Widget Top 3 trên màn hình chính Android | Nằm trong phạm vi MVP từ Assignment 2. Đã có bản demo trong `android-widget/`. Nhu cầu của người dùng (A6) sẽ được kiểm tra trong [[Usability Testing]]. Rủi ro: cần code native Kotlin hoặc XML. Truy vết: US8, N6. Xem [[Changes since Assignment 1]] |
+| F8 | Widget Top 3 trên màn hình chính Android | Nằm trong phạm vi MVP từ Assignment 2. Đã có bản demo trong `android-widget/`. Nhu cầu của người dùng (A6) sẽ được kiểm tra trong kiểm thử prototype. Rủi ro: cần code native Kotlin hoặc XML. Truy vết: US8, N6. Xem [[Changes since Assignment 1]] |
 
 ## Loại khỏi MVP
 

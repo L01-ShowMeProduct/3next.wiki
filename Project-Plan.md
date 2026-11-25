@@ -48,7 +48,7 @@ Mỗi task nên có một Issue trên GitHub, gán người và milestone. Cột
 | ID | Việc | Phụ trách | Trạng thái |
 |---|---|---|---|
 | D01 | Thiết kế Figma, design system và prototype | Phạm Tấn Thành | Đã có prototype, cần sửa một số điểm về khả năng truy cập |
-| D02 | Kiểm thử prototype với ít nhất 3 người ngoài nhóm | Cả nhóm | Chưa thực hiện, đã có kịch bản ([[Usability Testing]]) |
+| D02 | Kiểm thử prototype với ít nhất 3 người ngoài nhóm | Cả nhóm | Đã thực hiện, kết quả trong case study Behance |
 | D03 | Case study Behance | Cả nhóm | Đang soạn trong Figma |
 | D04 | Landing page | Ngô Quý Chính | Đã đăng trên GitHub Pages |
 | D05 | Cập nhật wiki cho Assignment 2 | Cả nhóm | Đang làm |

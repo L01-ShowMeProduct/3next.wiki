@@ -45,7 +45,7 @@ User capture một câu nói hoặc dòng chữ lộn xộn, và ngay lập tứ
 
 - **F7 – Push notification khi có việc gấp (High / Medium).** Đây là giá trị mobile thứ hai (nhắc chủ động, user không cần tự nhớ mở app) và là bước cuối của core flow. Với MVP chỉ cần bản đơn giản: thông báo khi task sắp đến hạn hoặc có ưu tiên cao, chưa cần tùy chỉnh phức tạp. Notification cũng giúp user quay lại dùng mỗi ngày, hỗ trợ chỉ số số ngày sử dụng liên tiếp.
 
-- **F8 – Widget Top 3 Android (High / High).** Nhóm đưa widget vào MVP vì đây là giá trị đặc trưng của mobile: xem 3 việc ngay trên màn hình chính mà không cần mở app. Effort cao vì cần code native riêng cho Android. Nhu cầu thực tế (A6) chưa được khảo sát nên sẽ kiểm tra trong [[Usability Testing]]. Không làm widget trên màn hình khóa vì Android điện thoại thường không hỗ trợ. Xem [[MVP Scope]].
+- **F8 – Widget Top 3 Android (High / High).** Nhóm đưa widget vào MVP vì đây là giá trị đặc trưng của mobile: xem 3 việc ngay trên màn hình chính mà không cần mở app. Effort cao vì cần code native riêng cho Android. Nhu cầu thực tế (A6) chưa được khảo sát nên sẽ kiểm tra trong kiểm thử prototype. Không làm widget trên màn hình khóa vì Android điện thoại thường không hỗ trợ. Xem [[MVP Scope]].
 
 ## Không đưa vào MVP
 

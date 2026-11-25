@@ -14,7 +14,7 @@ Claude (Anthropic), sử dụng qua Claude Code.
 | Soạn tài liệu wiki | Soạn và biên tập cấu trúc, câu chữ của nhiều trang wiki (hướng dự án, giả định, kế hoạch bằng chứng, canvas, user story, truy vết, thiết kế, kiểm thử) |
 | Viết mã | Bản backend NestJS ban đầu (sau đó nhóm thay bằng bản của nhóm), widget Android trong thư mục `android-widget/`, bản landing page thay thế `docs/landing-v1.html`, và phần bổ sung vào trang chính (khối trạng thái, số liệu khảo sát, tên nhóm, thẻ chia sẻ) |
 | Rà soát thiết kế | Đọc file Figma qua API để kiểm tra số liệu (số component, độ tương phản, vùng bấm, các điểm bắt đầu prototype) và đưa ra nhận xét cho nhóm sửa |
-| Kịch bản kiểm thử | Soạn kế hoạch, nhiệm vụ và mẫu ghi chép cho [[Usability Testing]] |
+| Kịch bản kiểm thử | Soạn kế hoạch, nhiệm vụ và mẫu ghi chép cho buổi kiểm thử prototype |
 
 ## AI không làm những việc gì
 
