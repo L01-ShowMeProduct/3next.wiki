@@ -15,12 +15,12 @@
 |---|---|---|
 | Mobile UI & Voice | Capture, Top 3, confirm, voice-to-text, widget Android | Phạm Nguyễn Đăng Khoa |
 | AI Integration | Prompt, tách task, Cloud Function proxy, bộ test tiếng Việt | Bùi Trung Quân |
-| Backend & Notification | Firebase Auth / Firestore, ranking logic, notification, offline | Phạm Tấn Thành |
+| Backend & Notification | API NestJS, ranking logic, notification, offline | Phạm Tấn Thành |
 | Research, QA & Docs | Phỏng vấn, test, Wiki, board, nộp bài | Ngô Quý Chính (Leader) |
 
 ## Công nghệ
 
-- Frontend: React + TypeScript.
+- Frontend: Flutter (Dart).
 
 ## Backlog
 

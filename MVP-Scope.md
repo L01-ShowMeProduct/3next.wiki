@@ -48,7 +48,7 @@ Lý do chi tiết từng feature: [[Impact-Effort Matrix]].
 | Người dùng không tin thứ tự Top 3 | A2 | Hiển thị lý do xếp hạng, cho phép đổi thứ tự |
 | Notification bị hệ thống chặn | A5 | Test trên thiết bị Android thật |
 | Chi phí gọi LLM tăng | Chi phí | Giới hạn lượt gọi, dùng Cloud Function làm proxy |
-| Widget là code native, khó tích hợp với app React | F8 | Đã có bản demo native. Thống nhất cách tích hợp khi làm Assignment 3 |
+| Widget là code native, khó tích hợp với app Flutter | F8 | Đã có bản demo native. Thống nhất cách tích hợp khi làm Assignment 3 |
 
 ## Kích thước MVP
 

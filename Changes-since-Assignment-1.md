@@ -12,7 +12,7 @@ Những gì đã đổi so với Assignment 1, lý do và bằng chứng.
 | 6 | Nhập liệu | Voice là điểm nhấn | Nhập chữ là mặc định, giọng nói là lựa chọn | Khảo sát: chỉ 1/14 thích nói hơn gõ, 6/14 tùy tình huống, 7/14 thích gõ |
 | 7 | Trạng thái và lỗi | Chỉ có luồng chính | Thêm trạng thái lỗi, danh sách trống, mất mạng, xin quyền micro | Để người dùng không mất câu đã nhập. Có 4/14 người lo AI hiểu sai. Xem [[Design and Prototype]] |
 | 8 | Lối thoát khi mất mạng | Chưa có | Có nút "Tách trên máy" khi không kết nối được | Mất mạng vẫn phải ghi được việc, không cần gọi máy chủ |
-| 9 | Công nghệ | Flutter, Firebase | Frontend React và TypeScript, backend NestJS có Swagger | Quyết định của nhóm khi bắt đầu hiện thực |
+| 9 | Công nghệ | Flutter, Firebase | Flutter (Dart), backend NestJS có Swagger chạy trên Azure | Bản Flutter chạy được từ giai đoạn demo nên nhóm giữ lại. Backend tự viết thay cho Firebase |
 | 10 | Kiểm chứng | Phỏng vấn, khảo sát | Thêm kiểm thử prototype với người dùng ngoài nhóm | Yêu cầu của Assignment 2 |
 
 ## Chưa đổi
