@@ -28,7 +28,7 @@ User capture một câu nói hoặc dòng chữ lộn xộn, và ngay lập tứ
 | **High Impact** | Quick wins: F1 Capture text, F2 Capture voice, F4 Xác nhận/sửa task, F6 Đánh dấu hoàn thành | Major projects: F3 AI tách task, F5 Xếp hạng + Top 3, F7 Push notification, F8 Widget Android |
 | **Low Impact** | Fill-ins: Habit tracking, Chuỗi hằng ngày, Báo cáo tổng hợp | Bỏ qua: Widget trên màn hình khóa, Full note-taking, Full calendar, Team collaboration/social, Advanced project management |
 
-![Impact-Effort Matrix](https://github.com/L01-ShowMeProduct/3next/raw/develop/docs/assets/impact-effort-matrix.png)
+![Impact-Effort Matrix](https://raw.githubusercontent.com/L01-ShowMeProduct/3next/main/docs/assets/impact-effort-matrix.png)
 
 ## Vì sao chọn các feature này
 - **F1 – Capture bằng text (High / Low).** Đây là input tối thiểu của flow và là phương án dự phòng khi user không tiện nói (đang ở lớp, nơi ồn). Làm nhanh nên có thể test sớm toàn bộ pipeline AI mà chưa cần voice.

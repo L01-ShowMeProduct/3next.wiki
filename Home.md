@@ -6,9 +6,15 @@
 
 Wiki của nhóm **L01 – Show Me Product**, môn **Phát triển Ứng dụng trên Thiết bị Di động (CO3043)**, Assignment 1 (Product Discovery & Foundation) và Assignment 2 (Product Design, Prototyping & Validation).
 
-3Next giúp sinh viên có lịch dày ghi lại task/deadline bằng giọng nói hoặc text. AI tách nội dung thành task, deadline, mức ưu tiên và luôn chỉ hiển thị **3 việc nên làm tiếp theo**.
+3Next giúp sinh viên có lịch dày ghi lại task/deadline bằng giọng nói hoặc text. Ứng dụng tách ghi chú thành từng việc, gợi ý hạn và mức ưu tiên. Top 3 hiển thị tối đa ba việc nên làm tiếp. Người dùng có thể mở danh sách chưa xong hoặc đã xong.
 
-## Điểm vào của bài nộp
+## Bài tập lớn 3 · Ứng dụng Android
+
+[Báo cáo PDF](https://github.com/L01-ShowMeProduct/3next/blob/main/report/3Next-BTL3.pdf) · [Tải bản nộp RC4](https://github.com/L01-ShowMeProduct/3next/releases/tag/v1.0.3-rc.4) · [Poster A0](https://github.com/L01-ShowMeProduct/3next/blob/main/poster/poster.pdf)
+
+Các trang nghiên cứu và thiết kế bên dưới ghi lại hai giai đoạn đầu. Xem chương 6 và 7 của báo cáo để đối chiếu kết quả kiểm thử và phản hồi trên ứng dụng Android.
+
+## Tài liệu bài tập lớn 1 và 2
 
 | Mục | Link |
 |---|---|

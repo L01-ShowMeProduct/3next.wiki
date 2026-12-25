@@ -63,5 +63,5 @@ Mỗi task nên có một Issue trên GitHub, gán người và milestone. Cột
 
 ## Quy ước làm việc
 
-- Tạo nhánh từ `develop`, đặt tên `feature/...`, `fix/...`, `docs/...`.
+- Tạo nhánh từ `main`, đặt tên `feature/...`, `fix/...`, `docs/...`.
 - Mỗi PR cần ít nhất 1 người review. Không push thẳng vào `main`.
